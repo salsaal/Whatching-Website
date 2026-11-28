@@ -45,8 +45,10 @@ const KEEP = new Map(
     "Apple",
     "Razorpay",
     "Stripe",
+    "Shopify",
     "WooCommerce",
-    "WordPress"
+    "WordPress",
+    "European"
   ].map((w) => [w.toLowerCase(), w])
 );
 
@@ -54,6 +56,7 @@ const sentenceCase = (s: string) => {
   const isCaps = s === s.toUpperCase() && /[A-Z]{3}/.test(s);
   const words = (isCaps ? s.toLowerCase() : s).split(/(\s+)/);
   const fixed = words.map((w) => {
+    if (/^u\.s\.$/i.test(w)) return "U.S.";
     const core = w.replace(/[^a-z]/gi, "").toLowerCase();
     const keep = KEEP.get(core);
     return keep ? w.replace(new RegExp(core, "i"), keep) : w;

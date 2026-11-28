@@ -4,7 +4,7 @@ import LegalLayout from "@/components/marketing/LegalLayout";
 // The policy text, one paragraph per line. LegalLayout turns numbered and
 // all-caps lines into sections and builds the contents list.
 const content = `This Privacy Policy is intended for global users and is designed to align with generally applicable international privacy and data protection principles, including GDPR, CCPA/CPRA, and similar privacy frameworks where applicable.
-Last Updated: November 27, 2026
+Last Updated: November 29, 2026
 This Privacy Policy describes how Whatching collects, uses, stores, shares, and protects your information when you use our website, platform, APIs, dashboard, WhatsApp automation tools, and related services (collectively, the "Services").
 By accessing or using our Services, you agree to the practices described in this Privacy Policy.
 Please also review our Terms of Service, which govern your use of the Services.
@@ -108,7 +108,23 @@ A cart with no activity for 7 days is closed
 Cart details are deleted 30 days after the cart is closed
 - When a business disconnects its store, its order and cart data is deleted 30 days later
 
-3. HOW DO WE PROCESS YOUR INFORMATION?
+3. SHOPIFY STORES
+This section explains what happens to shoppers' information when a business connects its Shopify store to Whatching through the Whatching Shopify app.
+What We Receive
+For each order, we receive the details we need to send the business's WhatsApp messages:
+The order number and status
+The payment type and order total
+The buyer's name and phone number
+We don't receive addresses or email addresses.
+When We Delete It
+We delete this data:
+When Shopify asks us to remove a shopper's data or a store's data
+When the business deletes its Whatching workspace
+
+Payments
+For businesses that use the Whatching Shopify app, payments are processed by Shopify.
+
+4. HOW DO WE PROCESS YOUR INFORMATION?
 We process your information for purposes including:
 Providing and operating our Services
 Managing user accounts
@@ -124,7 +140,7 @@ Providing customer support
 Analyzing product usage and performance
 We process personal information only where we have a valid legal basis.
 
-4. WHAT LEGAL BASES DO WE RELY ON?
+5. WHAT LEGAL BASES DO WE RELY ON?
 Depending on your jurisdiction, we may process your information under the following legal bases:
 Your consent
 Performance of a contract
@@ -134,7 +150,7 @@ Protection against fraud or misuse
 Protection of vital interests
 If you are located in the European Economic Area (EEA), United Kingdom, or similar jurisdictions, you may have additional rights under applicable privacy laws including GDPR.
 
-5. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
+6. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
 We may share your information with:
 Cloud hosting providers
 Analytics providers
@@ -152,7 +168,7 @@ To comply with court orders or applicable laws
 We do not sell personal information.
 We also do not share personal information for cross-context behavioral advertising except where permitted by law and explicitly disclosed.
 
-6. DO WE USE COOKIES AND TRACKING TECHNOLOGIES?
+7. DO WE USE COOKIES AND TRACKING TECHNOLOGIES?
 Yes. We use cookies, pixels, analytics tools, and similar tracking technologies to:
 Keep users logged in
 Understand platform usage
@@ -163,12 +179,12 @@ Support marketing and advertising activities
 You may disable cookies through your browser settings, but certain features may not function properly.
 Where required by applicable law, we obtain consent before using non-essential cookies or tracking technologies.
 
-7. HOW DO WE HANDLE SOCIAL LOGINS?
+8. HOW DO WE HANDLE SOCIAL LOGINS?
 If you choose to register or log in using third-party providers such as Google, Facebook, or similar services, we may receive profile information associated with your account.
 The information received depends on your privacy settings with the provider.
 We recommend reviewing the privacy policies of those third-party providers.
 
-8. HOW LONG DO WE KEEP YOUR INFORMATION?
+9. HOW LONG DO WE KEEP YOUR INFORMATION?
 We retain personal information only for as long as reasonably necessary to:
 Provide the Services
 Comply with legal obligations
@@ -179,7 +195,7 @@ When data is no longer required, we delete, anonymize, or securely isolate it un
 We do not guarantee permanent storage of message history, uploaded contact lists, automation logs, or related platform data unless explicitly stated in your subscription plan or separate written agreement.
 Files in chats are kept for 15 days and messages for 180 days.
 
-9. HOW DO WE KEEP YOUR INFORMATION SAFE?
+10. HOW DO WE KEEP YOUR INFORMATION SAFE?
 We implement appropriate technical and organizational safeguards including:
 Role-based access controls
 Secure credential handling
@@ -196,12 +212,12 @@ Monitoring and logging
 Regular security updates
 However, no electronic transmission or storage method is completely secure, and we cannot guarantee absolute security.
 
-10. DO WE COLLECT INFORMATION FROM MINORS?
+11. DO WE COLLECT INFORMATION FROM MINORS?
 Our Services are not intended for individuals under 18 years of age.
 We do not knowingly collect personal information from minors. If we become aware that such information has been collected, we will take appropriate steps to delete it.
 If you believe a minor has provided us with information, contact us at hello@whatching.com
 
-11. WHAT ARE YOUR PRIVACY RIGHTS?
+12. WHAT ARE YOUR PRIVACY RIGHTS?
 Depending on applicable laws, you may have the right to:
 Access your personal information
 Correct inaccurate data
@@ -219,11 +235,11 @@ Replying STOP to messages where applicable
 Contacting us directly
 We may still send service-related communications.
 
-12. DO-NOT-TRACK FEATURES
+13. DO-NOT-TRACK FEATURES
 Some browsers include Do-Not-Track (DNT) settings.
 Because there is currently no universal standard for DNT signals, our Services may not respond to such signals.
 
-13. CALIFORNIA PRIVACY RIGHTS
+14. CALIFORNIA PRIVACY RIGHTS
 If you are a California resident, you may have rights under the California Consumer Privacy Act (CCPA) or California Privacy Rights Act (CPRA), including rights to:
 Know what personal data we collect
 Request deletion of your data
@@ -236,11 +252,11 @@ We also do not share personal information for cross-context behavioral advertisi
 To exercise California privacy rights, contact:
 hello@whatching.com
 
-14. INTERNATIONAL USERS
+15. INTERNATIONAL USERS
 If you access our Services from outside India, your information may be transferred to and processed in countries where data protection laws may differ from your jurisdiction.
 By using our Services, you consent to such transfers where legally permitted.
 
-15. THIRD-PARTY SERVICES
+16. THIRD-PARTY SERVICES
 Our platform may integrate with third-party services including:
 Meta / WhatsApp APIs
 Stripe
@@ -251,12 +267,12 @@ CRM platforms
 Marketing tools
 We are not responsible for the privacy practices, security controls, or data handling activities of third-party services. Users should review the privacy policies of all third-party integrations before enabling them.
 
-16. DO WE MAKE UPDATES TO THIS POLICY?
+17. DO WE MAKE UPDATES TO THIS POLICY?
 Yes. We may update this Privacy Policy periodically.
 Updated versions will include a revised "Last Updated" date. Continued use of the Services after changes become effective constitutes acceptance of the revised policy.
 If material changes are made, we may provide additional notice through the Services, email notifications, or website announcements where required by law.
 
-17. HOW CAN YOU CONTACT US?
+18. HOW CAN YOU CONTACT US?
 If you have questions, requests, or concerns regarding this Privacy Policy, contact us at:
 Whatching
 6/8A Kustia Road
@@ -265,14 +281,14 @@ India
 Email: hello@whatching.com
 Website: https://www.whatching.com/
 
-18. HOW CAN YOU REVIEW, UPDATE, OR DELETE YOUR DATA?
+19. HOW CAN YOU REVIEW, UPDATE, OR DELETE YOUR DATA?
 You may request access, correction, or deletion of your personal information by:
 Logging into your account settings
 Contacting our support team
 Submitting a privacy request through our website
 We will process requests in accordance with applicable privacy and data protection laws.
 
-19. GDPR PRIVACY RIGHTS (EUROPEAN USERS)
+20. GDPR PRIVACY RIGHTS (EUROPEAN USERS)
 If you are located in the European Economic Area (EEA), United Kingdom, or Switzerland, you may have rights under applicable privacy laws including the GDPR.
 These rights may include:
 Right of access
@@ -285,7 +301,7 @@ Right to withdraw consent
 Right to lodge complaints with a supervisory authority
 Where required by law, we rely on lawful bases such as consent, contractual necessity, legal obligations, or legitimate interests.
 
-20. U.S. STATE PRIVACY RIGHTS
+21. U.S. STATE PRIVACY RIGHTS
 Residents of certain U.S. states may have additional rights under applicable privacy laws, including rights to:
 Access collected personal information
 Request deletion
@@ -295,11 +311,11 @@ Limit use of sensitive personal information
 Appeal denied privacy requests
 Users may exercise these rights by contacting us at hello@whatching.com.
 
-21. CROSS-BORDER DATA TRANSFERS
+22. CROSS-BORDER DATA TRANSFERS
 Your information may be processed and stored in countries other than your own.
 Where legally required, we implement reasonable safeguards for international data transfers, which may include contractual protections, data processing agreements, or equivalent mechanisms recognized under applicable laws.
 
-22. GOVERNING LAW
+23. GOVERNING LAW
 This Privacy Policy shall be governed by and construed in accordance with the laws of India, without regard to conflict of law principles.
 Any disputes arising in connection with this Privacy Policy shall be subject to the exclusive jurisdiction of the courts located in Kolkata, West Bengal, India.`;
 
