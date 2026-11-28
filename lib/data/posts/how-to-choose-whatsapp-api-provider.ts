@@ -24,7 +24,7 @@ const post: BlogPost = {
     small: "before you choose a WhatsApp API provider"
   },
   date: "2026-11-19",
-  updated: "2026-11-28",
+  updated: "2026-11-29",
   keyword: "best whatsapp business api provider india",
   summary:
     "The best WhatsApp Business API provider in India is the one whose full monthly cost and features fit your business. Check that it uses Meta's official platform, what it adds to Meta's message charges, the plan price with GST, contact and team limits, Instagram support, how AI is counted, trial and contract terms, support, and who controls your number and data.",
@@ -191,7 +191,7 @@ const post: BlogPost = {
         ],
         [
           "Plan price and GST",
-          "Basic ₹2,499 and Pro ₹3,999 a month, plus 18% GST. Enterprise is custom."
+          "Basic ₹2,499 and Pro ₹3,999 a month, plus 18% GST. Enterprise is custom. Store add-on (WooCommerce or Shopify): ₹799 a month plus GST, included in Enterprise."
         ],
         [
           "Limits",
@@ -219,7 +219,7 @@ const post: BlogPost = {
         ],
         [
           "Not available today",
-          "Automatic chat routing, a CRM or sales pipeline, store integrations and abandoned-cart recovery, back-in-stock alerts, report export, response-time reports, conversion tracking, WhatsApp Forms (coming later), white-label, a mobile app and yearly billing."
+          "Automatic chat routing, a CRM or sales pipeline, back-in-stock alerts, report export, response-time reports, conversion tracking, WhatsApp Forms (coming later), white-label, a mobile app and yearly billing."
         ]
       ]
     },

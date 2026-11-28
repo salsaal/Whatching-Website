@@ -89,6 +89,7 @@ export const pricingPlans: PricingPlan[] = [
     features: [
       "Everything in Pro",
       "Larger broadcast lists",
+      "Store included",
       "Custom set-up for your business",
       "Unlimited team members",
       "More WhatsApp numbers",
@@ -99,7 +100,7 @@ export const pricingPlans: PricingPlan[] = [
   }
 ];
 
-// The six highlights shown on each plan card (home and /pricing). They are
+// The highlights shown on each plan card (home and /pricing). They are
 // picked from each plan's own feature list above, so wording stays in sync;
 // the full comparison table on /pricing lists everything.
 const highlightNames: Record<string, string[]> = {
@@ -122,6 +123,7 @@ const highlightNames: Record<string, string[]> = {
   enterprise: [
     "Everything in Pro",
     "Larger broadcast lists",
+    "Store included",
     "Unlimited team members",
     "More WhatsApp numbers",
     "Dedicated account manager",
@@ -136,6 +138,15 @@ export const highlightsFor = (plan: PricingPlan) => {
     ...(plan.featureGroups?.flatMap((g) => g.items) ?? [])
   ];
   return pool.filter((feature) => wanted.includes(feature));
+};
+
+// The store add-on, sold on top of Basic or Pro and included in Enterprise.
+export const storeAddon = {
+  name: "Store add-on",
+  price: "₹799",
+  period: "/month + GST",
+  desc: "Connect your WooCommerce or Shopify store: order confirmations, cash-on-delivery confirmations and cart reminders on WhatsApp.",
+  note: "Free during the 7-day trial."
 };
 
 // Meta's per-message list rates for India in INR, read from Meta's official
@@ -189,6 +200,11 @@ export const pricingFaq = [
     question: "What does 'broadcasts and drips to up to 10,000 contacts' mean?",
     answer:
       "You can save as many WhatsApp contacts as you like, and every contact can chat with you, your bot and your team. Broadcasts and drips go to your 10,000 most recently active contacts (25,000 on Pro). Order confirmations, cart reminders and cash-on-delivery confirmations go to every customer. Need a bigger broadcast list? Move to Pro or talk to us."
+  },
+  {
+    question: "Is the store integration included?",
+    answer:
+      "It's an add-on: ₹799/month + GST for one WooCommerce or Shopify store. It's included in the free trial and in Enterprise. Your store stays connected if you turn it off; messages just pause."
   },
   {
     question: "Can I cancel anytime?",

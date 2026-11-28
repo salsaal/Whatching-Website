@@ -29,7 +29,7 @@ const post: BlogPost = {
     versus: "Wati"
   },
   date: "2026-11-19",
-  updated: "2026-11-28",
+  updated: "2026-11-29",
   keyword: "wati alternative india",
   summary:
     "Wati suits businesses that want more channels in one inbox, automatic routing, CRM and Shopify integrations, a mobile app, or a yearly plan for three users at ₹2,199 a month. Whatching suits businesses that pay monthly, want Meta's message charges at 0% markup, and want the owner plus five team members and Instagram automation for ₹3,999 a month. Wati prices were checked on 19 November 2026.",
@@ -173,7 +173,7 @@ const post: BlogPost = {
         `**Paying yearly.** Wati Growth costs ₹2,199 a month billed annually ${src}, which is less than Whatching Basic at ₹2,499. Whatching has no yearly plan.`,
         `**More channels in one inbox.** Wati's inbox covers WhatsApp, calling, Facebook, Instagram, TikTok, webchat and RCS ${src}. Whatching covers WhatsApp and Instagram.`,
         `**Automatic routing.** Pro routes chats to teams and operators, and Business adds round-robin assignment ${csrc}. Whatching assigns chats manually.`,
-        `**Integrations.** Growth includes 2 commerce or CRM integrations and Shopify abandoned-cart tools, Pro includes 5 integrations including HubSpot, and Business includes Salesforce. The Shopify integration is a USD 4.99 a month add-on ${src}. Whatching has no CRM, store integrations or abandoned-cart recovery.`,
+        `**Integrations.** Growth includes 2 commerce or CRM integrations and Shopify abandoned-cart tools, Pro includes 5 integrations including HubSpot, and Business includes Salesforce. The Shopify integration is a USD 4.99 a month add-on ${src}. Whatching has no CRM. It connects one WooCommerce or Shopify store as a ₹799/month add-on (included in Enterprise), for order confirmations, cash-on-delivery confirmations and cart reminders.`,
         `**Phone access.** Wati's plan comparison lists a mobile app inbox ${csrc}. Whatching has no mobile app.`,
         `**Keeping the WhatsApp Business app.** Wati also supports using the WhatsApp Business app and Wati on the same number, and its coexistence page describes a pay-as-you-go option with no monthly fee ([coexistence page](${WCO})).`,
         `**Larger set-ups.** Business lists voice AI agents, multiple numbers and ad accounts, and higher sending speeds ${src}.`

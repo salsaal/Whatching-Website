@@ -1,5 +1,5 @@
 import React from "react";
-import { Check, CheckCircle2, Minus } from "lucide-react";
+import { Check, CheckCircle2, Minus, Store } from "lucide-react";
 import Seo from "@/components/Seo/Seo";
 import { faqSchema, softwareApplicationSchema } from "@/lib/seo";
 import SiteShell from "@/components/marketing/SiteShell";
@@ -12,7 +12,8 @@ import {
   metaConversationPricing,
   metaPricingSource,
   pricingFaq,
-  pricingPlans
+  pricingPlans,
+  storeAddon
 } from "@/lib/data/pricing";
 
 type Value = string | boolean;
@@ -75,6 +76,15 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
       {
         label: "Unlimited Instagram conversations",
         values: [false, true, true]
+      }
+    ]
+  },
+  {
+    heading: "Online store",
+    rows: [
+      {
+        label: "WooCommerce or Shopify store",
+        values: ["₹799/month add-on", "₹799/month add-on", "Included"]
       }
     ]
   },
@@ -169,6 +179,66 @@ const PricingPage = () => {
                 </Reveal>
               ))}
             </div>
+
+            {/* Store add-on, sold on top of Basic or Pro. */}
+            <Reveal delay={0.2}>
+              <div
+                id="store-add-on"
+                className="max-w-5xl mx-auto mt-6 rounded-2xl p-6 sm:p-7 flex flex-col md:flex-row md:items-center gap-4 md:gap-8"
+                style={{
+                  background: "var(--surface)",
+                  border: "1px solid var(--border-light)",
+                  boxShadow: "var(--shadow-card)"
+                }}
+              >
+                <span
+                  className="w-11 h-11 rounded-xl grid place-items-center shrink-0"
+                  style={{ background: "var(--accent-wash)" }}
+                  aria-hidden
+                >
+                  <Store
+                    className="w-5 h-5"
+                    style={{ color: "var(--primary)" }}
+                  />
+                </span>
+                <div className="flex-1 min-w-0">
+                  <h3
+                    className="text-lg font-bold"
+                    style={{ color: "var(--text-primary)" }}
+                  >
+                    {storeAddon.name}
+                  </h3>
+                  <p
+                    className="text-sm mt-1 leading-relaxed"
+                    style={{ color: "var(--text-secondary)" }}
+                  >
+                    {storeAddon.desc}
+                  </p>
+                </div>
+                <div className="shrink-0 md:text-right">
+                  <p style={{ color: "var(--text-primary)" }}>
+                    <span
+                      className="text-2xl font-extrabold"
+                      style={{ letterSpacing: "-0.02em" }}
+                    >
+                      {storeAddon.price}
+                    </span>
+                    <span
+                      className="text-sm ml-1"
+                      style={{ color: "var(--text-secondary)" }}
+                    >
+                      {storeAddon.period}
+                    </span>
+                  </p>
+                  <p
+                    className="text-sm mt-0.5"
+                    style={{ color: "var(--text-secondary)" }}
+                  >
+                    {storeAddon.note} Included in Enterprise.
+                  </p>
+                </div>
+              </div>
+            </Reveal>
           </div>
         </section>
 
