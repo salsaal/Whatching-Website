@@ -147,7 +147,7 @@ const post: BlogPost = {
         `**Large contact lists.** Interakt lists unlimited contacts ${src}. Whatching has unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro.`,
         `**Instagram only.** If you only need Instagram, Interakt's Instagram-only Starter costs ₹999 a month plus taxes ${src}.`,
         `**Paying upfront.** Interakt Growth costs ₹26,399 a year, about ₹2,200 a month ${src}. Whatching has no yearly plan.`,
-        `**Online stores.** Interakt lists a Shopify integration with order updates, abandoned checkout reminders and cash-on-delivery to prepaid flows, plus WhatsApp catalogues, a checkout bot and WhatsApp Pay ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on (included in Enterprise), for order confirmations, cash-on-delivery confirmations and cart reminders. Shopify is coming soon.`,
+        `**Online stores.** Interakt lists a Shopify integration with order updates, abandoned checkout reminders and cash-on-delivery to prepaid flows, plus WhatsApp catalogues, a checkout bot and WhatsApp Pay ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on, GST included, for order confirmations, cash-on-delivery confirmations and cart reminders; Enterprise includes it. Shopify is coming soon.`,
         `**Sales teams.** Interakt sells a Sales CRM with pipelines and automatic assignment of new leads ${src}. Whatching has no CRM or sales pipeline.`,
         `**Automatic chat assignment.** Interakt's Advanced plan assigns chats automatically ${src}. Whatching assigns chats manually.`,
         `**Extra channels and tools.** Interakt lists WhatsApp Forms, conversion tracking through custom events, outbound calling from the inbox on Advanced, RCS on Enterprise and over 60 integrations ${src}. Whatching does not have conversion tracking or WhatsApp Forms yet.`,
@@ -212,7 +212,7 @@ const post: BlogPost = {
     {
       question: "Does Whatching connect to Shopify like Interakt?",
       answer:
-        "Not yet. WooCommerce is available now with the Store add-on (₹499/month + GST), and Shopify is coming soon."
+        "Not yet. WooCommerce is available now with the Store add-on (₹499/month incl. GST), and Shopify is coming soon."
     },
     {
       question: "Can I pay yearly for Whatching?",

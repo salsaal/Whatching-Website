@@ -145,7 +145,7 @@ export const highlightsFor = (plan: PricingPlan) => {
 export const storeAddon = {
   name: "Store add-on",
   price: "₹499",
-  period: "/month + GST",
+  period: "/month incl. GST",
   desc: "Connect your WooCommerce store: order confirmations, cash-on-delivery confirmations and cart reminders on WhatsApp.",
   soon: "Shopify: coming soon.",
   note: "Free during the 7-day trial."
@@ -206,7 +206,7 @@ export const pricingFaq = [
   {
     question: "Is the store integration included?",
     answer:
-      "It's an add-on: ₹499/month + GST for one WooCommerce store. It's included in the free trial and in Enterprise. Your store stays connected if you turn it off; messages just pause. Shopify is coming soon."
+      "It's an add-on: ₹499/month (GST included) for one WooCommerce store. It's included in the free trial and in Enterprise. Your store stays connected if you turn it off; messages just pause. Shopify is coming soon."
   },
   {
     question: "Can I cancel anytime?",

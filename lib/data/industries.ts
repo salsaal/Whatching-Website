@@ -162,7 +162,7 @@ export const industries: Industry[] = [
       {
         question: "Does Whatching connect to my online store?",
         answer:
-          "Yes, if your store runs on WooCommerce. The Store add-on (₹499/month + GST, included in the free trial and in Enterprise) sends order confirmations, cash-on-delivery confirmations and cart reminders on WhatsApp. Shopify is coming soon."
+          "Yes, if your store runs on WooCommerce. The Store add-on (₹499/month incl. GST, included in the free trial and in Enterprise) sends order confirmations, cash-on-delivery confirmations and cart reminders on WhatsApp. Shopify is coming soon."
       },
       {
         question: "What does an order update cost to send?",

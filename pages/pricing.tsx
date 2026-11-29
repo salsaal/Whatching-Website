@@ -84,7 +84,11 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
     rows: [
       {
         label: "WooCommerce store",
-        values: ["₹499/month add-on", "₹499/month add-on", "Included"]
+        values: [
+          "₹499/month add-on, incl. GST",
+          "₹499/month add-on, incl. GST",
+          "Included"
+        ]
       }
     ]
   },
@@ -334,8 +338,9 @@ const PricingPage = () => {
               className="text-sm text-center mt-6"
               style={{ color: "var(--text-secondary)" }}
             >
-              Prices per month, plus 18% GST. Billed monthly; cancel any time
-              and your plan runs to the end of the month you paid for.
+              Plan prices are per month, plus 18% GST. The Store add-on price
+              includes GST. Billed monthly; cancel any time and your plan runs
+              to the end of the month you paid for.
             </p>
           </div>
         </section>
