@@ -41,7 +41,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs Wati: what is the short answer?" },
     {
       type: "p",
-      text: "Wati brings WhatsApp, Instagram, Facebook, TikTok, webchat, RCS and calling into one inbox, routes chats automatically on its higher plans, and connects to tools like Shopify, HubSpot and Salesforce. Its Growth plan costs less than Whatching Basic if you pay annually. Whatching costs less on monthly billing at both levels and at the five-user level on any billing, passes Meta's message charges on at 0% markup and includes Instagram automation on Pro. Whatching bills monthly only and has no automatic routing, CRM or store integrations."
+      text: "Wati brings WhatsApp, Instagram, Facebook, TikTok, webchat, RCS and calling into one inbox, routes chats automatically on its higher plans, and connects to tools like Shopify, HubSpot and Salesforce. Its Growth plan costs less than Whatching Basic if you pay annually. Whatching costs less on monthly billing at both levels and at the five-user level on any billing, passes Meta's message charges on at 0% markup and includes Instagram automation on Pro. Whatching bills monthly only and has no automatic routing or CRM. It connects a WooCommerce store as a ₹499/month add-on."
     },
     {
       type: "h2",
@@ -173,7 +173,7 @@ const post: BlogPost = {
         `**Paying yearly.** Wati Growth costs ₹2,199 a month billed annually ${src}, which is less than Whatching Basic at ₹2,499. Whatching has no yearly plan.`,
         `**More channels in one inbox.** Wati's inbox covers WhatsApp, calling, Facebook, Instagram, TikTok, webchat and RCS ${src}. Whatching covers WhatsApp and Instagram.`,
         `**Automatic routing.** Pro routes chats to teams and operators, and Business adds round-robin assignment ${csrc}. Whatching assigns chats manually.`,
-        `**Integrations.** Growth includes 2 commerce or CRM integrations and Shopify abandoned-cart tools, Pro includes 5 integrations including HubSpot, and Business includes Salesforce. The Shopify integration is a USD 4.99 a month add-on ${src}. Whatching has no CRM. It connects one WooCommerce or Shopify store as a ₹799/month add-on (included in Enterprise), for order confirmations, cash-on-delivery confirmations and cart reminders.`,
+        `**Integrations.** Growth includes 2 commerce or CRM integrations and Shopify abandoned-cart tools, Pro includes 5 integrations including HubSpot, and Business includes Salesforce. The Shopify integration is a USD 4.99 a month add-on ${src}. Whatching has no CRM. It connects one WooCommerce store as a ₹499/month add-on (included in Enterprise), for order confirmations, cash-on-delivery confirmations and cart reminders. Shopify is coming soon.`,
         `**Phone access.** Wati's plan comparison lists a mobile app inbox ${csrc}. Whatching has no mobile app.`,
         `**Keeping the WhatsApp Business app.** Wati also supports using the WhatsApp Business app and Wati on the same number, and its coexistence page describes a pay-as-you-go option with no monthly fee ([coexistence page](${WCO})).`,
         `**Larger set-ups.** Business lists voice AI agents, multiple numbers and ad accounts, and higher sending speeds ${src}.`

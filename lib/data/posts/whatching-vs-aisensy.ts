@@ -28,7 +28,7 @@ const post: BlogPost = {
   updated: "2026-11-29",
   keyword: "aisensy alternative",
   summary:
-    "AiSensy suits businesses that want a free plan to start, a low ₹1,500 entry price, more agents per plan, store integrations and a mobile app. Whatching suits businesses that want the chatbot builder and AI included in the plan, Meta's message charges at 0% markup and Instagram automation on Pro. AiSensy prices below were checked on 19 November 2026.",
+    "AiSensy suits businesses that want a free plan to start, a low ₹1,500 entry price, more agents per plan, a Shopify integration and a mobile app. Whatching suits businesses that want the chatbot builder and AI included in the plan, Meta's message charges at 0% markup and Instagram automation on Pro. AiSensy prices below were checked on 19 November 2026.",
   blocks: [
     {
       type: "p",
@@ -173,7 +173,7 @@ const post: BlogPost = {
         `**Starting for free.** The Free Forever plan lets you get the WhatsApp Business API, apply for the blue tick and run Meta ads at no plan cost, though broadcasting needs a paid plan ${src}. Whatching has a 7-day trial and no free plan.`,
         `**A lower entry price.** AiSensy Basic is ₹1,500 a month, and ₹1,350 a month on yearly billing ${src}. Whatching Basic is ₹2,499 a month and has no yearly plan.`,
         `**More agents.** AiSensy Basic includes the owner and 5 agents, with unlimited contacts ${src}. Whatching Basic includes the owner and 2 team members. Whatching has unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro.`,
-        `**Online stores.** AiSensy lists Shopify and WooCommerce integrations on Basic for order, shipping and abandoned-cart messages ${src}. Whatching connects one WooCommerce or Shopify store as a ₹799/month add-on (included in Enterprise), for order confirmations, cash-on-delivery confirmations and cart reminders.`,
+        `**Online stores.** AiSensy lists Shopify and WooCommerce integrations on Basic for order, shipping and abandoned-cart messages ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on (included in Enterprise), for order confirmations, cash-on-delivery confirmations and cart reminders. Shopify is coming soon.`,
         `**Payments, forms and catalogues.** AiSensy's features page lists WhatsApp Payments, WhatsApp Forms, catalogues, carousel cards and webviews ${fsrc}. Whatching does not have WhatsApp Forms yet.`,
         `**Creating ads.** AiSensy's Ads Manager creates and manages Click-to-WhatsApp and other Meta ads from inside the tool ${src}.`,
         `**Automatic assignment and reports.** Custom agent rules assign chats automatically from Pro, and Premium adds downloadable reports and number masking ${src}. Whatching assigns chats manually and has no report export.`,

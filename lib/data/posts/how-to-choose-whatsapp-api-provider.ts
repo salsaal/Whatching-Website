@@ -191,7 +191,7 @@ const post: BlogPost = {
         ],
         [
           "Plan price and GST",
-          "Basic ₹2,499 and Pro ₹3,999 a month, plus 18% GST. Enterprise is custom. Store add-on (WooCommerce or Shopify): ₹799 a month plus GST, included in Enterprise."
+          "Basic ₹2,499 and Pro ₹3,999 a month, plus 18% GST. Enterprise is custom. Store add-on for WooCommerce: ₹499 a month plus GST, included in Enterprise. Shopify is coming soon."
         ],
         [
           "Limits",

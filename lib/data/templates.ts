@@ -147,7 +147,7 @@ export const templates: WaTemplate[] = [
       "Hi Arjun, you left 2 linen shirts in your cart at Rang Ethnic Store. Items are not reserved until you pay, so complete your order if you still want them. Reply here if you have a question about size, delivery or payment.",
     footer: "Reply STOP to opt out",
     buttons: [{ type: "url", text: "Complete my order" }],
-    tips: "With the Store add-on, Whatching sends cart reminders for a connected WooCommerce or Shopify store. Without it, build the list from your store's abandoned-cart report and send it as a broadcast. Meta treats cart reminders as marketing."
+    tips: "With the Store add-on, Whatching sends cart reminders for a connected WooCommerce store (Shopify is coming soon). Without it, build the list from your store's abandoned-cart report and send it as a broadcast. Meta treats cart reminders as marketing."
   },
 
   // ----------------------------------------------------------------- Education

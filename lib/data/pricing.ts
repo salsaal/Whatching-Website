@@ -141,11 +141,13 @@ export const highlightsFor = (plan: PricingPlan) => {
 };
 
 // The store add-on, sold on top of Basic or Pro and included in Enterprise.
+// WooCommerce only for now; the Shopify app is not listed yet.
 export const storeAddon = {
   name: "Store add-on",
-  price: "₹799",
+  price: "₹499",
   period: "/month + GST",
-  desc: "Connect your WooCommerce or Shopify store: order confirmations, cash-on-delivery confirmations and cart reminders on WhatsApp.",
+  desc: "Connect your WooCommerce store: order confirmations, cash-on-delivery confirmations and cart reminders on WhatsApp.",
+  soon: "Shopify: coming soon.",
   note: "Free during the 7-day trial."
 };
 
@@ -204,7 +206,7 @@ export const pricingFaq = [
   {
     question: "Is the store integration included?",
     answer:
-      "It's an add-on: ₹799/month + GST for one WooCommerce or Shopify store. It's included in the free trial and in Enterprise. Your store stays connected if you turn it off; messages just pause."
+      "It's an add-on: ₹499/month + GST for one WooCommerce store. It's included in the free trial and in Enterprise. Your store stays connected if you turn it off; messages just pause. Shopify is coming soon."
   },
   {
     question: "Can I cancel anytime?",

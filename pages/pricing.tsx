@@ -83,8 +83,8 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
     heading: "Online store",
     rows: [
       {
-        label: "WooCommerce or Shopify store",
-        values: ["₹799/month add-on", "₹799/month add-on", "Included"]
+        label: "WooCommerce store",
+        values: ["₹499/month add-on", "₹499/month add-on", "Included"]
       }
     ]
   },
@@ -213,6 +213,12 @@ const PricingPage = () => {
                     style={{ color: "var(--text-secondary)" }}
                   >
                     {storeAddon.desc}
+                  </p>
+                  <p
+                    className="text-xs font-semibold mt-2"
+                    style={{ color: "var(--text-muted)" }}
+                  >
+                    {storeAddon.soon}
                   </p>
                 </div>
                 <div className="shrink-0 md:text-right">
