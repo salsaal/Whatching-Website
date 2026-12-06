@@ -4,7 +4,7 @@ import LegalLayout from "@/components/marketing/LegalLayout";
 // The policy text, one paragraph per line. LegalLayout turns numbered and
 // all-caps lines into sections and builds the contents list.
 const content = `This Privacy Policy is intended for global users and is designed to align with generally applicable international privacy and data protection principles, including GDPR, CCPA/CPRA, and similar privacy frameworks where applicable.
-Last Updated: November 29, 2026
+Last Updated: December 7, 2026
 This Privacy Policy describes how Whatching collects, uses, stores, shares, and protects your information when you use our website, platform, APIs, dashboard, WhatsApp automation tools, and related services (collectively, the "Services").
 By accessing or using our Services, you agree to the practices described in this Privacy Policy.
 Please also review our Terms of Service, which govern your use of the Services.
@@ -194,6 +194,7 @@ Maintain business records
 When data is no longer required, we delete, anonymize, or securely isolate it unless retention is legally required.
 We do not guarantee permanent storage of message history, uploaded contact lists, automation logs, or related platform data unless explicitly stated in your subscription plan or separate written agreement.
 Files in chats are kept for 15 days and messages for 180 days.
+Contacts a business deletes are removed for good, with their chats, 30 days after they're deleted.
 
 10. HOW DO WE KEEP YOUR INFORMATION SAFE?
 We implement appropriate technical and organizational safeguards including:
