@@ -319,7 +319,7 @@ export const industries: Industry[] = [
         question:
           "Can we keep using the WhatsApp Business app at the front desk?",
         answer:
-          "Yes. You can keep using the WhatsApp Business app on the same number while you use Whatching. Meta calls this coexistence."
+          "Yes. You can keep using the WhatsApp Business app on the same number while you use Whatching. Meta calls this coexistence. Contacts you save on your phone are added to Whatching automatically. You can turn this off for each number at any time."
       }
     ]
   },

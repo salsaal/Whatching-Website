@@ -14,7 +14,7 @@ const post: BlogPost = {
     small: "One number, both at once"
   },
   date: "2026-11-19",
-  updated: "2026-11-19",
+  updated: "2026-12-09",
   keyword: "whatsapp coexistence",
   summary:
     "WhatsApp coexistence lets you keep using the WhatsApp Business app on your phone while a platform such as Whatching uses the same number through Meta's API. Messages are mirrored between the two, and up to six months of one-to-one chats and your contacts can be synced. Some app features switch off, including broadcast lists, disappearing messages and live location.",
@@ -84,6 +84,10 @@ const post: BlogPost = {
     {
       type: "p",
       text: "Sharing past chats is your choice. During setup, the app asks you to confirm whether to share your chat history. If you decline, your past chats are not shared with the platform."
+    },
+    {
+      type: "p",
+      text: "Contacts you save on your phone are added to Whatching automatically. You can turn this off for each number at any time."
     },
     {
       type: "p",

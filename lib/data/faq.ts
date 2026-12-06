@@ -52,7 +52,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Can I keep using the WhatsApp Business app?",
         answer:
-          "Yes. You can keep using the WhatsApp Business app on your phone with the same number while you use Whatching. Meta calls this coexistence."
+          "Yes. You can keep using the WhatsApp Business app on your phone with the same number while you use Whatching. Meta calls this coexistence. Contacts you save on your phone are added to Whatching automatically. You can turn this off for each number at any time."
       },
       {
         question: "Do I need approved templates?",
