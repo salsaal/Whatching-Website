@@ -155,6 +155,14 @@ export const storeAddon = {
   note: "Free during the 7-day trial."
 };
 
+// Contact packs: each adds 5,000 contacts to the sending list for ₹499 a
+// month, GST included. Up to 2 packs on Basic and 10 on Pro; not part of
+// Enterprise. Shown as one line under the plans (home and /pricing).
+export const contactPack = {
+  lead: "Need more?",
+  text: "Add 5,000 contacts to your sending list for ₹499/month (GST included)."
+};
+
 // Meta's per-message list rates for India in INR, read from Meta's official
 // pricing page (rate card effective 1 October 2026, checked 18 November 2026).
 // Update the date and figures together when Meta changes them.
@@ -205,7 +213,7 @@ export const pricingFaq = [
   {
     question: "What is the sending list?",
     answer:
-      "You can save as many WhatsApp contacts as you like. Your sending list holds up to 10,000 of them (25,000 on Pro), and they get your broadcasts and drips. Set aside contacts you no longer message: they keep their chats, leave the sending list and don't count, and they come back by themselves if they message you. If your sending list goes over, you have 7 days to set some aside or move up a plan before new broadcasts pause. Chats, bot replies and order messages always work for every contact."
+      "You can save as many WhatsApp contacts as you like. Your sending list holds up to 10,000 of them (25,000 on Pro), and they get your broadcasts and drips. Set aside contacts you no longer message: they keep their chats, leave the sending list and don't count, and they come back by themselves if they message you. If your sending list goes over, you have 7 days to set some aside or move up a plan before new broadcasts pause. Chats, bot replies and order messages always work for every contact. Need more room? Add 5,000 contacts for ₹499 a month, up to 2 packs on Basic and 10 on Pro."
   },
   {
     question: "Is the store integration included?",

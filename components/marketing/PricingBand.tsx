@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
-import { highlightsFor, pricingPlans } from "@/lib/data/pricing";
+import { contactPack, highlightsFor, pricingPlans } from "@/lib/data/pricing";
 import { PRODUCT_APP_URL } from "@/lib/data/nav";
 
 // A short line under each button, so the next step is clear.
@@ -148,6 +148,20 @@ const PricingBand = () => (
           );
         })}
       </div>
+
+      {/* Contact packs, for a bigger sending list on Basic or Pro. */}
+      <p
+        className="text-sm text-center mt-6"
+        style={{ color: "var(--text-secondary)" }}
+      >
+        <span
+          className="font-semibold"
+          style={{ color: "var(--text-primary)" }}
+        >
+          {contactPack.lead}
+        </span>{" "}
+        {contactPack.text}
+      </p>
     </div>
   </section>
 );

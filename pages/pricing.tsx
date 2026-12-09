@@ -13,7 +13,8 @@ import {
   metaPricingSource,
   pricingFaq,
   pricingPlans,
-  storeAddon
+  storeAddon,
+  contactPack
 } from "@/lib/data/pricing";
 
 type Value = string | boolean;
@@ -179,6 +180,20 @@ const PricingPage = () => {
                 </Reveal>
               ))}
             </div>
+
+            {/* Contact packs, for a bigger sending list on Basic or Pro. */}
+            <p
+              className="text-sm text-center mt-6 max-w-5xl mx-auto"
+              style={{ color: "var(--text-secondary)" }}
+            >
+              <span
+                className="font-semibold"
+                style={{ color: "var(--text-primary)" }}
+              >
+                {contactPack.lead}
+              </span>{" "}
+              {contactPack.text}
+            </p>
 
             {/* Store add-on, sold on top of Basic or Pro. */}
             <Reveal delay={0.2}>
