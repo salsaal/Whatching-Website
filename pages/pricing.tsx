@@ -26,16 +26,12 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
     heading: "Limits",
     rows: [
       {
-        label: "WhatsApp contacts",
+        label: "Contacts",
         values: ["Unlimited", "Unlimited", "Unlimited"]
       },
       {
-        label: "Broadcasts and drips",
-        values: [
-          "Up to 10,000 contacts",
-          "Up to 25,000 contacts",
-          "Larger lists"
-        ]
+        label: "Sending list",
+        values: ["10,000", "25,000", "More"]
       },
       { label: "WhatsApp numbers", values: ["1", "Up to 2", "More"] },
       {

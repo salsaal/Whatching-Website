@@ -24,7 +24,7 @@ const post: BlogPost = {
     small: "before you choose a WhatsApp API provider"
   },
   date: "2026-11-19",
-  updated: "2026-11-29",
+  updated: "2026-12-09",
   keyword: "best whatsapp business api provider india",
   summary:
     "The best WhatsApp Business API provider in India is the one whose full monthly cost and features fit your business. Check that it uses Meta's official platform, what it adds to Meta's message charges, the plan price with GST, contact and team limits, Instagram support, how AI is counted, trial and contract terms, support, and who controls your number and data.",
@@ -195,7 +195,7 @@ const post: BlogPost = {
         ],
         [
           "Limits",
-          "Unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro. Basic: 1 number, owner + 2 team members. Pro: up to 2 numbers, owner + 5. Enterprise: larger broadcast lists, unlimited team members and more numbers."
+          "Unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro. Basic: 1 number, owner + 2 team members. Pro: up to 2 numbers, owner + 5. Enterprise: a bigger sending list, unlimited team members and more numbers."
         ],
         [
           "Instagram",

@@ -24,7 +24,7 @@ const post: BlogPost = {
     versus: "Interakt"
   },
   date: "2026-11-19",
-  updated: "2026-11-29",
+  updated: "2026-12-09",
   keyword: "interakt alternative",
   summary:
     "Interakt suits businesses that want unlimited agents, Shopify and payment tools, a sales CRM and discounts for paying quarterly or yearly. Whatching suits businesses that want Meta's message charges at 0% markup, AI usage included in the plan, and WhatsApp and Instagram automation together on one ₹3,999 Pro plan. Interakt prices below were checked on 19 November 2026.",
@@ -36,7 +36,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs Interakt: what is the short answer?" },
     {
       type: "p",
-      text: "Interakt includes unlimited agents and unlimited contacts on every plan, has Shopify, catalogue and payment tools, sells a separate sales CRM, and gives discounts for quarterly or yearly payment. Whatching passes Meta's message charges on at 0% markup, includes AI usage in each plan, and puts WhatsApp and Instagram automation together on its Pro plan. Whatching bills monthly only and has unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro. It limits team members, so a large team may fit Interakt's plans better."
+      text: "Interakt includes unlimited agents and unlimited contacts on every plan, has Shopify, catalogue and payment tools, sells a separate sales CRM, and gives discounts for quarterly or yearly payment. Whatching passes Meta's message charges on at 0% markup, includes AI usage in each plan, and puts WhatsApp and Instagram automation together on its Pro plan. Whatching bills monthly only and has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro. It limits team members, so a large team may fit Interakt's plans better."
     },
     {
       type: "h2",
@@ -70,7 +70,7 @@ const post: BlogPost = {
         ],
         [
           "Contacts",
-          "Unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro.",
+          "Unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro.",
           `Unlimited contacts on every plan. ${src}`
         ],
         [
@@ -144,7 +144,7 @@ const post: BlogPost = {
       type: "ul",
       items: [
         `**Large teams.** Every Interakt plan includes unlimited agents ${src}. Whatching Pro includes the owner and 5 team members, and unlimited team members need the Enterprise plan.`,
-        `**Large contact lists.** Interakt lists unlimited contacts ${src}. Whatching has unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro.`,
+        `**Large contact lists.** Interakt lists unlimited contacts ${src}. Whatching has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro.`,
         `**Instagram only.** If you only need Instagram, Interakt's Instagram-only Starter costs ₹999 a month plus taxes ${src}.`,
         `**Paying upfront.** Interakt Growth costs ₹26,399 a year, about ₹2,200 a month ${src}. Whatching has no yearly plan.`,
         `**Online stores.** Interakt lists a Shopify integration with order updates, abandoned checkout reminders and cash-on-delivery to prepaid flows, plus WhatsApp catalogues, a checkout bot and WhatsApp Pay ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on, GST included, for order confirmations, cash-on-delivery confirmations and cart reminders; Enterprise includes it. Shopify is coming soon.`,

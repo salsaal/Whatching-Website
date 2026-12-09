@@ -29,7 +29,7 @@ const post: BlogPost = {
     versus: "Wati"
   },
   date: "2026-11-19",
-  updated: "2026-11-29",
+  updated: "2026-12-09",
   keyword: "wati alternative india",
   summary:
     "Wati suits businesses that want more channels in one inbox, automatic routing, CRM and Shopify integrations, a mobile app, or a yearly plan for three users at ₹2,199 a month. Whatching suits businesses that pay monthly, want Meta's message charges at 0% markup, and want the owner plus five team members and Instagram automation for ₹3,999 a month. Wati prices were checked on 19 November 2026.",
@@ -80,7 +80,7 @@ const post: BlogPost = {
         ],
         [
           "Contacts and broadcasts",
-          "Unlimited contacts; broadcasts and drips reach up to 10,000 on Basic and 25,000 on Pro.",
+          "Unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro.",
           `Contact limits are not listed on their pricing page. Broadcasts: up to 15K a month on Growth, unlimited on Pro and Business. ${src}`
         ],
         [

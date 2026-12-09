@@ -29,8 +29,8 @@ export const pricingPlans: PricingPlan[] = [
     ctaHref: "app",
     features: [
       "Bulk WhatsApp messaging",
-      "Unlimited WhatsApp contacts",
-      "Broadcasts and drips to up to 10,000 contacts",
+      "Save unlimited contacts",
+      "10,000 in your sending list",
       "Automatic lead qualification",
       "0% markup on Meta's charges",
       "Drag-and-drop chatbot builder",
@@ -59,7 +59,8 @@ export const pricingPlans: PricingPlan[] = [
     ctaHref: "app",
     features: [
       "Everything in Basic",
-      "Broadcasts and drips to up to 25,000 contacts",
+      "Save unlimited contacts",
+      "25,000 in your sending list",
       "Up to 2 WhatsApp numbers",
       "Owner + 5 team members",
       "AI usage included: 3M"
@@ -88,7 +89,8 @@ export const pricingPlans: PricingPlan[] = [
     ctaHref: "mailto:hello@whatching.com?subject=Enterprise%20plan",
     features: [
       "Everything in Pro",
-      "Larger broadcast lists",
+      "Save unlimited contacts",
+      "A bigger sending list",
       "Store included",
       "Custom set-up for your business",
       "Unlimited team members",
@@ -105,8 +107,8 @@ export const pricingPlans: PricingPlan[] = [
 // the full comparison table on /pricing lists everything.
 const highlightNames: Record<string, string[]> = {
   basic: [
-    "Unlimited WhatsApp contacts",
-    "Broadcasts and drips to up to 10,000 contacts",
+    "Save unlimited contacts",
+    "10,000 in your sending list",
     "Drag-and-drop chatbot builder",
     "WhatsApp AI agent",
     "Owner + 2 team members",
@@ -114,7 +116,8 @@ const highlightNames: Record<string, string[]> = {
   ],
   pro: [
     "Everything in Basic",
-    "Broadcasts and drips to up to 25,000 contacts",
+    "Save unlimited contacts",
+    "25,000 in your sending list",
     "Up to 2 WhatsApp numbers",
     "Owner + 5 team members",
     "Instagram automations",
@@ -122,7 +125,8 @@ const highlightNames: Record<string, string[]> = {
   ],
   enterprise: [
     "Everything in Pro",
-    "Larger broadcast lists",
+    "Save unlimited contacts",
+    "A bigger sending list",
     "Store included",
     "Unlimited team members",
     "More WhatsApp numbers",
@@ -199,9 +203,9 @@ export const pricingFaq = [
       "No. Meta's message charges are billed at official rates with 0% markup, separate from your Whatching subscription — see the breakdown below."
   },
   {
-    question: "What does 'broadcasts and drips to up to 10,000 contacts' mean?",
+    question: "What is the sending list?",
     answer:
-      "You can save as many WhatsApp contacts as you like, and every contact can chat with you, your bot and your team. Broadcasts and drips go to your 10,000 most recently active contacts (25,000 on Pro). Order confirmations, cart reminders and cash-on-delivery confirmations go to every customer. Need a bigger broadcast list? Move to Pro or talk to us."
+      "You can save as many WhatsApp contacts as you like. Your sending list holds up to 10,000 of them (25,000 on Pro), and they get your broadcasts and drips. Set aside contacts you no longer message: they keep their chats, leave the sending list and don't count, and they come back by themselves if they message you. If your sending list goes over, you have 7 days to set some aside or move up a plan before new broadcasts pause. Chats, bot replies and order messages always work for every contact."
   },
   {
     question: "Is the store integration included?",
