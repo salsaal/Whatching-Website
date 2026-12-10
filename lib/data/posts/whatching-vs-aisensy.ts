@@ -25,7 +25,7 @@ const post: BlogPost = {
     versus: "AiSensy"
   },
   date: "2026-11-19",
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   keyword: "aisensy alternative",
   summary:
     "AiSensy suits businesses that want a free plan to start, a low ₹1,500 entry price, more agents per plan, a Shopify integration and a mobile app. Whatching suits businesses that want the chatbot builder and AI included in the plan, Meta's message charges at 0% markup and Instagram automation on Pro. AiSensy prices below were checked on 19 November 2026.",
@@ -37,7 +37,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs AiSensy: what is the short answer?" },
     {
       type: "p",
-      text: "AiSensy has a Free Forever plan, a ₹1,500 Basic plan, unlimited contacts, five agents on Basic, Shopify and WooCommerce integrations, Android and iOS apps, and discounts for quarterly or yearly payment. Its chatbot builder and AI agent are sold as add-ons. Whatching includes the chatbot builder and AI usage in every plan, passes Meta's message charges on at 0% markup and adds Instagram automation on Pro. Whatching bills monthly only and has no free plan."
+      text: "AiSensy has a Free Forever plan, a ₹1,500 Basic plan, unlimited contacts, five agents on Basic, Shopify and WooCommerce integrations, and Android and iOS apps. Its chatbot builder and AI agent are sold as add-ons. Whatching includes the chatbot builder and AI usage in every plan, passes Meta's message charges on at 0% markup and adds Instagram automation on Pro. Whatching has no free plan. Both cost less per month if you pay every 3 months or yearly."
     },
     {
       type: "h2",
@@ -55,9 +55,9 @@ const post: BlogPost = {
           `Free Forever ₹0, Basic ₹1,500, Pro ₹3,200, Premium ₹9,100, Unlimited ₹45,000, Enterprise custom. The page does not say whether GST is included. ${src}`
         ],
         [
-          "Quarterly or yearly prices",
-          "None. Monthly billing only.",
-          `Quarterly saves 5% and yearly saves 10%. Yearly: Basic ₹16,200, Pro ₹34,560, Premium ₹98,280. ${src}`
+          "Prices for paying every 3 months or yearly",
+          "Every 3 months: Basic ₹6,897, Pro ₹11,097. Yearly: Basic ₹25,188, Pro ₹40,788. Plus 18% GST.",
+          `Every 3 months saves 5% and yearly saves 10%. Yearly: Basic ₹16,200, Pro ₹34,560, Premium ₹98,280. ${src}`
         ],
         [
           "Meta message charges",
@@ -106,8 +106,8 @@ const post: BlogPost = {
         ],
         [
           "Billing terms",
-          "Monthly only. No yearly plan.",
-          `Monthly, quarterly or yearly. All billing is pre-paid. Upgrades and downgrades are pro-rata. ${src}`
+          "Monthly, every 3 months or yearly. Yearly plans are paid by card.",
+          `Monthly, every 3 months or yearly. All billing is pre-paid. Upgrades and downgrades are pro-rata. ${src}`
         ]
       ]
     },
@@ -171,7 +171,7 @@ const post: BlogPost = {
       type: "ul",
       items: [
         `**Starting for free.** The Free Forever plan lets you get the WhatsApp Business API, apply for the blue tick and run Meta ads at no plan cost, though broadcasting needs a paid plan ${src}. Whatching has a 7-day trial and no free plan.`,
-        `**A lower entry price.** AiSensy Basic is ₹1,500 a month, and ₹1,350 a month on yearly billing ${src}. Whatching Basic is ₹2,499 a month and has no yearly plan.`,
+        `**A lower entry price.** AiSensy Basic is ₹1,500 a month, and ₹1,350 a month on yearly billing ${src}. Whatching Basic is ₹2,499 a month, or ₹2,099 a month paid yearly, plus 18% GST.`,
         `**More agents.** AiSensy Basic includes the owner and 5 agents, with unlimited contacts ${src}. Whatching Basic includes the owner and 2 team members. Whatching has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro.`,
         `**Online stores.** AiSensy lists Shopify and WooCommerce integrations on Basic for order, shipping and abandoned-cart messages ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on, GST included, for order confirmations, cash-on-delivery confirmations and cart reminders; Enterprise includes it. Shopify is coming soon.`,
         `**Payments, forms and catalogues.** AiSensy's features page lists WhatsApp Payments, WhatsApp Forms, catalogues, carousel cards and webviews ${fsrc}. Whatching does not have WhatsApp Forms yet.`,

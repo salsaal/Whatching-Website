@@ -15,7 +15,7 @@ const post: BlogPost = {
     small: "to reply freely after a customer's last message"
   },
   date: "2026-07-10",
-  updated: "2026-11-19",
+  updated: "2026-12-10",
   keyword: "what is whatsapp business api",
   summary:
     "The WhatsApp Business API is Meta's official way for businesses to send and receive WhatsApp messages through software, so a team, a chatbot and an AI agent can share one number. You connect your number through a provider such as Whatching, start chats with Meta-approved templates, reply freely within 24 hours of a customer's last message, and pay Meta for each delivered message.",
@@ -184,7 +184,7 @@ const post: BlogPost = {
         "**Automation with a way out.** A chatbot builder and AI agent are useful only if they hand chats to a person when needed. Whatching's do both.",
         "**Reports you can act on.** Look for broadcast results, button clicks, which ads bring chats and what Meta has charged.",
         "**Keeping your app.** If you rely on the WhatsApp Business app, ask whether the provider supports coexistence on the same number.",
-        "**Fair terms.** Look for a free trial and clear billing. Whatching bills monthly, and if you cancel, your plan runs to the end of the paid month."
+        "**Fair terms.** Look for a free trial and clear billing. Whatching lets you pay monthly, every 3 months or yearly, and if you cancel, your plan runs to the end of the period you paid for."
       ]
     },
     { type: "embed", name: "trial" },

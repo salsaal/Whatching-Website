@@ -29,10 +29,10 @@ const post: BlogPost = {
     versus: "Wati"
   },
   date: "2026-11-19",
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   keyword: "wati alternative india",
   summary:
-    "Wati suits businesses that want more channels in one inbox, automatic routing, CRM and Shopify integrations, a mobile app, or a yearly plan for three users at ₹2,199 a month. Whatching suits businesses that pay monthly, want Meta's message charges at 0% markup, and want the owner plus five team members and Instagram automation for ₹3,999 a month. Wati prices were checked on 19 November 2026.",
+    "Wati suits businesses that want more channels in one inbox, automatic routing, CRM and Shopify integrations, or a mobile app. Whatching suits businesses that want lower plan prices before tax, Meta's message charges at 0% markup, and the owner plus five team members and Instagram automation for ₹3,999 a month. Wati prices were checked on 19 November 2026.",
   blocks: [
     {
       type: "p",
@@ -41,7 +41,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs Wati: what is the short answer?" },
     {
       type: "p",
-      text: "Wati brings WhatsApp, Instagram, Facebook, TikTok, webchat, RCS and calling into one inbox, routes chats automatically on its higher plans, and connects to tools like Shopify, HubSpot and Salesforce. Its Growth plan costs less than Whatching Basic if you pay annually. Whatching costs less on monthly billing at both levels and at the five-user level on any billing, passes Meta's message charges on at 0% markup and includes Instagram automation on Pro. Whatching bills monthly only and has no automatic routing or CRM. It connects a WooCommerce store as a ₹499/month add-on, GST included."
+      text: "Wati brings WhatsApp, Instagram, Facebook, TikTok, webchat, RCS and calling into one inbox, routes chats automatically on its higher plans, and connects to tools like Shopify, HubSpot and Salesforce. Before tax, Whatching costs less at both levels whether you pay monthly, every 3 months or yearly. It passes Meta's message charges on at 0% markup and includes Instagram automation on Pro. Whatching has no automatic routing or CRM. It connects a WooCommerce store as a ₹499/month add-on, GST included."
     },
     {
       type: "h2",
@@ -59,9 +59,9 @@ const post: BlogPost = {
           `Growth ₹2,999, Pro ₹6,499, Business ₹18,499 a month. The page does not say whether tax is included. ${src}`
         ],
         [
-          "Quarterly or yearly prices",
-          "None. Monthly billing only.",
-          `Per month, billed quarterly: Growth ₹2,699, Pro ₹5,799, Business ₹16,799. Per month, billed annually: Growth ₹2,199, Pro ₹4,899, Business ₹14,799. ${src}`
+          "Prices for paying every 3 months or yearly",
+          "Per month, billed every 3 months: Basic ₹2,299, Pro ₹3,699. Per month, billed yearly: Basic ₹2,099, Pro ₹3,399. Plus 18% GST.",
+          `Per month, billed every 3 months: Growth ₹2,699, Pro ₹5,799, Business ₹16,799. Per month, billed yearly: Growth ₹2,199, Pro ₹4,899, Business ₹14,799. ${src}`
         ],
         [
           "Meta message charges",
@@ -110,8 +110,8 @@ const post: BlogPost = {
         ],
         [
           "Billing terms",
-          "Monthly only. No yearly plan.",
-          `Monthly, quarterly or annual. No cancellation fees, and no refunds on existing subscriptions or credits. Bank transfer on annual plans only. ${src}`
+          "Monthly, every 3 months or yearly. Yearly plans are paid by card.",
+          `Monthly, every 3 months or yearly. No cancellation fees, and no refunds on existing subscriptions or credits. Bank transfer on yearly plans only. ${src}`
         ]
       ]
     },
@@ -131,13 +131,13 @@ const post: BlogPost = {
         "Yearly billing, per month"
       ],
       rows: [
-        ["Whatching Pro", "Owner + 5", "₹3,999", "No yearly plan"],
+        ["Whatching Pro", "Owner + 5", "₹3,999", "₹3,399"],
         ["Wati Pro", "5", "₹6,499", "₹4,899"]
       ]
     },
     {
       type: "p",
-      text: "For three people, Whatching Basic (owner + 2) is ₹2,499 a month and Wati Growth (3 users) is ₹2,999 on monthly billing or ₹2,199 a month billed annually."
+      text: "For three people, Whatching Basic (owner + 2) is ₹2,499 a month, or ₹2,099 a month billed yearly. Wati Growth (3 users) is ₹2,999 a month, or ₹2,199 a month billed yearly."
     },
     { type: "h2", text: "Does Wati add a markup to Meta's charges?" },
     {
@@ -170,7 +170,6 @@ const post: BlogPost = {
     {
       type: "ul",
       items: [
-        `**Paying yearly.** Wati Growth costs ₹2,199 a month billed annually ${src}, which is less than Whatching Basic at ₹2,499. Whatching has no yearly plan.`,
         `**More channels in one inbox.** Wati's inbox covers WhatsApp, calling, Facebook, Instagram, TikTok, webchat and RCS ${src}. Whatching covers WhatsApp and Instagram.`,
         `**Automatic routing.** Pro routes chats to teams and operators, and Business adds round-robin assignment ${csrc}. Whatching assigns chats manually.`,
         `**Integrations.** Growth includes 2 commerce or CRM integrations and Shopify abandoned-cart tools, Pro includes 5 integrations including HubSpot, and Business includes Salesforce. The Shopify integration is a USD 4.99 a month add-on ${src}. Whatching has no CRM. It connects one WooCommerce store as a ₹499/month add-on, GST included, for order confirmations, cash-on-delivery confirmations and cart reminders; Enterprise includes it. Shopify is coming soon.`,
@@ -183,7 +182,7 @@ const post: BlogPost = {
     {
       type: "ul",
       items: [
-        "**Monthly billing at the five-user level.** Whatching Pro is ₹3,999 a month for the owner and 5 team members, with no yearly commitment.",
+        "**A lower price for five people.** Whatching Pro is ₹3,999 a month for the owner and 5 team members, or ₹3,399 a month paid yearly. Wati Pro is ₹6,499, or ₹4,899 a month billed yearly.",
         "**Meta's charges at 0% markup.** You pay Meta's rate for India on every message.",
         "**Instagram automation on Pro.** [Instagram automation](/features/instagram-automation) covers comment replies, comment-to-DM, story replies and an Instagram AI agent.",
         "**An AI agent trained on your business.** The [AI agent](/features/ai-chatbot) answers from your own documents, website and FAQs and hands the chat to a person. Basic includes 1M and Pro 3M of AI usage, with top-ups available.",
@@ -220,7 +219,7 @@ const post: BlogPost = {
     {
       question: "Is Whatching cheaper than Wati in India?",
       answer:
-        "On monthly billing, yes at both levels: Whatching Basic is ₹2,499 against Wati Growth at ₹2,999, and Whatching Pro is ₹3,999 against Wati Pro at ₹6,499. On annual billing, Wati Growth is ₹2,199 a month and Wati Pro ₹4,899 a month. Whatching passes Meta's message charges on at 0% markup, while Wati uses its own rate card."
+        "Before tax, yes at both levels, however you pay. On monthly billing, Whatching Basic is ₹2,499 against Wati Growth at ₹2,999, and Whatching Pro is ₹3,999 against Wati Pro at ₹6,499. Paying yearly, Whatching Basic is ₹2,099 a month against ₹2,199 for Wati Growth, and Whatching Pro is ₹3,399 against ₹4,899 for Wati Pro. Whatching's prices are plus 18% GST, and Wati's page does not say whether tax is included. Whatching passes Meta's message charges on at 0% markup, while Wati uses its own rate card."
     },
     {
       question: "Does Wati charge more than Meta's rate for WhatsApp messages?",

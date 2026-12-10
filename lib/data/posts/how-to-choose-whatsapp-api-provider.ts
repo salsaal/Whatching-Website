@@ -24,7 +24,7 @@ const post: BlogPost = {
     small: "before you choose a WhatsApp API provider"
   },
   date: "2026-11-19",
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   keyword: "best whatsapp business api provider india",
   summary:
     "The best WhatsApp Business API provider in India is the one whose full monthly cost and features fit your business. Check that it uses Meta's official platform, what it adds to Meta's message charges, the plan price with GST, contact and team limits, Instagram support, how AI is counted, trial and contract terms, support, and who controls your number and data.",
@@ -139,7 +139,7 @@ const post: BlogPost = {
       items: [
         "How long is the free trial, and which plan does it cover?",
         "Do you need to add a card to start?",
-        "Is billing monthly, quarterly or yearly, and how big is the discount for paying upfront?",
+        "Is billing monthly, every 3 months or yearly, and how big is the discount for paying upfront?",
         "Can you cancel at any time, and are unused months or prepaid credits refunded?",
         "Do upgrades and downgrades take effect straight away or at the end of the billing cycle?"
       ]
@@ -191,7 +191,7 @@ const post: BlogPost = {
         ],
         [
           "Plan price and GST",
-          "Basic ₹2,499 and Pro ₹3,999 a month, plus 18% GST. Enterprise is custom. Store add-on for WooCommerce: ₹499 a month including GST; Enterprise includes it. Shopify is coming soon."
+          "Basic ₹2,499 and Pro ₹3,999 a month, plus 18% GST, or ₹2,099 and ₹3,399 a month paid yearly. Enterprise is custom. Store add-on for WooCommerce: ₹499 a month including GST; Enterprise includes it. Shopify is coming soon."
         ],
         [
           "Limits",
@@ -207,7 +207,7 @@ const post: BlogPost = {
         ],
         [
           "Trial and contract",
-          "Free 7-day trial of Pro, no card needed. Monthly billing only; no yearly plan."
+          "Free 7-day trial of Pro, no card needed. Pay monthly, every 3 months or yearly; yearly plans are paid by card."
         ],
         [
           "Support",
@@ -219,7 +219,7 @@ const post: BlogPost = {
         ],
         [
           "Not available today",
-          "Automatic chat routing, a CRM or sales pipeline, back-in-stock alerts, report export, response-time reports, conversion tracking, WhatsApp Forms (coming later), white-label, a mobile app and yearly billing."
+          "Automatic chat routing, a CRM or sales pipeline, back-in-stock alerts, report export, response-time reports, conversion tracking, WhatsApp Forms (coming later), white-label and a mobile app."
         ]
       ]
     },

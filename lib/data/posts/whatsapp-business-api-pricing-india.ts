@@ -21,7 +21,7 @@ const post: BlogPost = {
     ]
   },
   date: "2026-11-19",
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   keyword: "whatsapp business api pricing india",
   summary:
     "In India, Meta charges for each delivered WhatsApp Business API message by type. As of 1 October 2026, marketing messages cost ₹0.8631 and utility, authentication and service messages cost ₹0.1150 each. Messages customers send you are free, every number gets 1,000 free service messages a month, and your software provider's plan is billed separately.",
@@ -229,7 +229,7 @@ const post: BlogPost = {
     {
       type: "table",
       caption:
-        "Whatching plans, billed monthly. Contacts are unlimited on every plan.",
+        "Whatching plans on monthly billing. Contacts are unlimited on every plan.",
       head: [
         "Plan",
         "Price a month",
@@ -246,7 +246,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Billing is monthly only. If you cancel, your plan stays active until the end of the month you have paid for, and that month is not refunded. The 1,000 free service messages apply to each number, so a Pro account using two numbers gets 1,000 free for each. The full comparison is on the [pricing page](/pricing), and Meta's charges are set out under [Meta charges](/pricing#meta-charges)."
+      text: "You can also pay every 3 months or yearly for a lower monthly price: Basic is ₹2,299 or ₹2,099 a month and Pro is ₹3,699 or ₹3,399, plus 18% GST. If you cancel, your plan stays active until the end of the period you have paid for, and that period is not refunded. The 1,000 free service messages apply to each number, so a Pro account using two numbers gets 1,000 free for each. The full comparison is on the [pricing page](/pricing), and Meta's charges are set out under [Meta charges](/pricing#meta-charges)."
     },
     {
       type: "h2",

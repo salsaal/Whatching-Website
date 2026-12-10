@@ -24,10 +24,10 @@ const post: BlogPost = {
     versus: "Interakt"
   },
   date: "2026-11-19",
-  updated: "2026-12-09",
+  updated: "2026-12-10",
   keyword: "interakt alternative",
   summary:
-    "Interakt suits businesses that want unlimited agents, Shopify and payment tools, a sales CRM and discounts for paying quarterly or yearly. Whatching suits businesses that want Meta's message charges at 0% markup, AI usage included in the plan, and WhatsApp and Instagram automation together on one ₹3,999 Pro plan. Interakt prices below were checked on 19 November 2026.",
+    "Interakt suits businesses that want unlimited agents, Shopify and payment tools, and a sales CRM. Whatching suits businesses that want Meta's message charges at 0% markup, AI usage included in the plan, and WhatsApp and Instagram automation together on one ₹3,999 Pro plan. Interakt prices below were checked on 19 November 2026.",
   blocks: [
     {
       type: "p",
@@ -36,7 +36,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs Interakt: what is the short answer?" },
     {
       type: "p",
-      text: "Interakt includes unlimited agents and unlimited contacts on every plan, has Shopify, catalogue and payment tools, sells a separate sales CRM, and gives discounts for quarterly or yearly payment. Whatching passes Meta's message charges on at 0% markup, includes AI usage in each plan, and puts WhatsApp and Instagram automation together on its Pro plan. Whatching bills monthly only and has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro. It limits team members, so a large team may fit Interakt's plans better."
+      text: "Interakt includes unlimited agents and unlimited contacts on every plan, has Shopify, catalogue and payment tools, and sells a separate sales CRM. Whatching passes Meta's message charges on at 0% markup, includes AI usage in each plan, and puts WhatsApp and Instagram automation together on its Pro plan. Both cost less per month if you pay every 3 months or yearly. Whatching has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro. It limits team members, so a large team may fit Interakt's plans better."
     },
     {
       type: "h2",
@@ -54,9 +54,9 @@ const post: BlogPost = {
           `Starter ₹999 (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799, Enterprise on request. Shown as '+taxes'. ${src}`
         ],
         [
-          "Quarterly or yearly prices",
-          "None. Monthly billing only.",
-          `Quarterly: Starter ₹3,499, Growth ₹7,699, Advanced ₹10,499. Yearly: Starter ₹11,999, Growth ₹26,399, Advanced ₹35,999. Plus taxes. ${src}`
+          "Prices for paying every 3 months or yearly",
+          "Every 3 months: Basic ₹6,897, Pro ₹11,097. Yearly: Basic ₹25,188, Pro ₹40,788. Plus 18% GST.",
+          `Every 3 months: Starter ₹3,499, Growth ₹7,699, Advanced ₹10,499. Yearly: Starter ₹11,999, Growth ₹26,399, Advanced ₹35,999. Plus taxes. ${src}`
         ],
         [
           "Meta message charges",
@@ -105,8 +105,8 @@ const post: BlogPost = {
         ],
         [
           "Billing terms",
-          "Monthly only. No yearly plan.",
-          `Monthly, quarterly (save 8%) or yearly (save 20%). ${src}`
+          "Monthly, every 3 months or yearly. Yearly plans are paid by card.",
+          `Monthly, every 3 months (save 8%) or yearly (save 20%). ${src}`
         ]
       ]
     },
@@ -146,7 +146,7 @@ const post: BlogPost = {
         `**Large teams.** Every Interakt plan includes unlimited agents ${src}. Whatching Pro includes the owner and 5 team members, and unlimited team members need the Enterprise plan.`,
         `**Large contact lists.** Interakt lists unlimited contacts ${src}. Whatching has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro.`,
         `**Instagram only.** If you only need Instagram, Interakt's Instagram-only Starter costs ₹999 a month plus taxes ${src}.`,
-        `**Paying upfront.** Interakt Growth costs ₹26,399 a year, about ₹2,200 a month ${src}. Whatching has no yearly plan.`,
+        `**Paying yearly at the higher level.** Interakt Advanced costs ₹35,999 a year, about ₹3,000 a month ${src}. Whatching Pro costs ₹40,788 a year, ₹3,399 a month, plus 18% GST.`,
         `**Online stores.** Interakt lists a Shopify integration with order updates, abandoned checkout reminders and cash-on-delivery to prepaid flows, plus WhatsApp catalogues, a checkout bot and WhatsApp Pay ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on, GST included, for order confirmations, cash-on-delivery confirmations and cart reminders; Enterprise includes it. Shopify is coming soon.`,
         `**Sales teams.** Interakt sells a Sales CRM with pipelines and automatic assignment of new leads ${src}. Whatching has no CRM or sales pipeline.`,
         `**Automatic chat assignment.** Interakt's Advanced plan assigns chats automatically ${src}. Whatching assigns chats manually.`,
@@ -196,7 +196,7 @@ const post: BlogPost = {
     {
       question: "Is Whatching cheaper than Interakt?",
       answer:
-        "On monthly billing, Whatching Basic is ₹2,499 and Interakt Growth is ₹2,799, while Whatching Pro is ₹3,999 and Interakt Advanced is ₹3,799. Interakt's yearly plans cost less per month and include unlimited agents. Whatching passes Meta's message charges on at 0% markup. Your total depends on team size, message volume and add-ons, so work out a full month for your own numbers."
+        "On monthly billing, Whatching Basic is ₹2,499 and Interakt Growth is ₹2,799, while Whatching Pro is ₹3,999 and Interakt Advanced is ₹3,799. Paying yearly, Whatching Basic is ₹2,099 a month against about ₹2,200 for Interakt Growth, and Whatching Pro is ₹3,399 a month against about ₹3,000 for Interakt Advanced. Interakt includes unlimited agents. Whatching passes Meta's message charges on at 0% markup. Your total depends on team size, message volume and add-ons, so work out a full month for your own numbers."
     },
     {
       question:
@@ -217,7 +217,7 @@ const post: BlogPost = {
     {
       question: "Can I pay yearly for Whatching?",
       answer:
-        "No. Whatching bills monthly only. Interakt offers quarterly billing with an 8% saving and yearly billing with a 20% saving."
+        "Yes. Whatching Basic is ₹25,188 a year (₹2,099 a month) and Pro is ₹40,788 a year (₹3,399 a month), plus 18% GST, paid by card. You can also pay every 3 months. Interakt offers the same choice, with 8% off for paying every 3 months and 20% off for paying yearly."
     },
     {
       question: "Do both tools handle Instagram?",
