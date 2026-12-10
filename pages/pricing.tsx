@@ -167,7 +167,7 @@ const PricingPage = () => {
     <>
       <Seo
         title="WhatsApp Business API Pricing in India | Whatching"
-        description="Plans from ₹2,499/month + GST. Meta's WhatsApp message charges are passed through at 0% markup. Compare Basic, Pro and Enterprise. Free 7-day Pro trial."
+        description="Plans from ₹2,099/month billed yearly + GST. Meta's WhatsApp message charges are passed through at 0% markup. Compare Basic, Pro and Enterprise. Free 7-day Pro trial."
         path="/pricing"
         jsonLd={[softwareApplicationSchema, faqSchema(pricingFaq)]}
       />
@@ -182,9 +182,9 @@ const PricingPage = () => {
                 title="Flexible pricing for every business."
                 description={
                   <>
-                    Plans from ₹2,499 a month, plus GST, or less when you pay
-                    quarterly or yearly. Meta&apos;s own message charges are
-                    passed on at 0% markup. Start your free{" "}
+                    Plans from ₹2,099 a month, billed yearly, plus GST.
+                    Meta&apos;s own message charges are passed on at 0% markup.
+                    Start your free{" "}
                     <span className="whitespace-nowrap">7-day</span> trial of
                     Pro. No card needed.
                   </>

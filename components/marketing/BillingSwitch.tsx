@@ -3,6 +3,8 @@ import { BillingPeriod, billingPeriods } from "@/lib/data/pricing";
 
 // Monthly · Quarterly · Yearly, above the plans on /pricing. These are
 // real radio buttons, so arrow keys and screen readers work as expected.
+// The "Save 7%" pills sit beside the label, or on the top edge on phones,
+// where the switch has no room for them inline.
 const BillingSwitch = ({
   value,
   onChange
@@ -25,7 +27,7 @@ const BillingSwitch = ({
       return (
         <label
           key={p.id}
-          className="cursor-pointer select-none rounded-full px-4 sm:px-5 py-2 text-sm font-semibold whitespace-nowrap transition-colors duration-200 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[var(--primary)]"
+          className="relative inline-flex items-center gap-2 cursor-pointer select-none rounded-full px-4 sm:px-5 py-2 text-sm font-semibold whitespace-nowrap transition-colors duration-200 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[var(--primary)]"
           style={
             on
               ? { background: "var(--graphite)", color: "#ffffff" }
@@ -41,6 +43,16 @@ const BillingSwitch = ({
             className="sr-only"
           />
           {p.label}
+          {/* The space keeps "Quarterly Save 7%" two words for screen readers. */}
+          {p.pill && " "}
+          {p.pill && (
+            <span
+              className="text-[11px] leading-none font-semibold px-2 py-1 rounded-full text-white max-sm:absolute max-sm:-top-3 max-sm:left-1/2 max-sm:-translate-x-1/2"
+              style={{ background: "var(--button-primary)" }}
+            >
+              {p.pill}
+            </span>
+          )}
         </label>
       );
     })}

@@ -12,10 +12,14 @@ export const billingPeriods: {
   label: string;
   /** How often the bill comes: "₹6,897 billed quarterly". */
   billed?: string;
+  /** Pill on the switch. Must be true for every plan: it's the lowest
+   *  saving (Basic saves 8.0% quarterly and 16.0% yearly, Pro 7.5% and
+   *  15.0%). Recheck if a price changes. */
+  pill?: string;
 }[] = [
   { id: "monthly", label: "Monthly" },
-  { id: "quarterly", label: "Quarterly", billed: "quarterly" },
-  { id: "yearly", label: "Yearly", billed: "yearly" }
+  { id: "quarterly", label: "Quarterly", billed: "quarterly", pill: "Save 7%" },
+  { id: "yearly", label: "Yearly", billed: "yearly", pill: "Save 15%" }
 ];
 
 // The price for paying quarterly or yearly: a per-month price, the exact
