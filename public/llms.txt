@@ -13,6 +13,9 @@ Plans are priced per month in Indian rupees, plus 18% GST: Basic â‚¹2,499, Pro â
 - [Instagram automation](https://www.whatching.com/features/instagram-automation)
 - [Analytics](https://www.whatching.com/features/analytics)
 
+## Developers
+- [Whatching API](https://www.whatching.com/developers): send WhatsApp template and text messages, send and verify login codes, and add or update contacts from your own systems. Included in the Pro plan.
+
 ## Pricing
 - [Pricing](https://www.whatching.com/pricing): plans, a full comparison, Meta's India rates per message with the source and date, and a calculator
 

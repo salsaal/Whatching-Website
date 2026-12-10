@@ -100,7 +100,8 @@ export const pricingPlans: PricingPlan[] = [
       "25,000 in your sending list",
       "Up to 2 WhatsApp numbers",
       "Owner + 5 team members",
-      "AI usage included: 3M"
+      "AI usage included: 3M",
+      "API and WhatsApp login codes (send and verify one-time codes)"
     ],
     featureGroups: [
       {
@@ -157,6 +158,7 @@ const highlightNames: Record<string, string[]> = {
     "25,000 in your sending list",
     "Up to 2 WhatsApp numbers",
     "Owner + 5 team members",
+    "API and WhatsApp login codes (send and verify one-time codes)",
     "Instagram automations",
     "Instagram AI agent"
   ],

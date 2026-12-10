@@ -64,6 +64,10 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
       {
         label: "Keep using the WhatsApp Business app",
         values: [true, true, true]
+      },
+      {
+        label: "API and WhatsApp login codes",
+        values: [false, true, true]
       }
     ]
   },

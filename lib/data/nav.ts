@@ -151,6 +151,7 @@ export const footerColumns = {
       href: "/tools/whatsapp-link-generator"
     },
     { label: "Glossary", href: "/glossary" },
+    { label: "Developer API", href: "/developers" },
     { label: "FAQ", href: "/faq" },
     { label: "Pricing", href: "/pricing" }
   ],
