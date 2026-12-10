@@ -6,7 +6,7 @@ import { PRODUCT_APP_URL } from "@/lib/data/nav";
 
 // A short line under each button, so the next step is clear.
 const ctaNotes: Record<string, string> = {
-  basic: "Pay monthly, every 3 months or yearly.",
+  basic: "Pay monthly, quarterly or yearly.",
   pro: "7-day free trial. No card needed.",
   enterprise: "For more numbers or very high volumes."
 };

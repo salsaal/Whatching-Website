@@ -246,7 +246,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      text: "You can also pay every 3 months or yearly for a lower monthly price: Basic is ₹2,299 or ₹2,099 a month and Pro is ₹3,699 or ₹3,399, plus 18% GST. If you cancel, your plan stays active until the end of the period you have paid for, and that period is not refunded. The 1,000 free service messages apply to each number, so a Pro account using two numbers gets 1,000 free for each. The full comparison is on the [pricing page](/pricing), and Meta's charges are set out under [Meta charges](/pricing#meta-charges)."
+      text: "You can also pay quarterly or yearly for a lower monthly price: Basic is ₹2,299 or ₹2,099 a month and Pro is ₹3,699 or ₹3,399, plus 18% GST. If you cancel, your plan stays active until the end of the period you have paid for, and that period is not refunded. The 1,000 free service messages apply to each number, so a Pro account using two numbers gets 1,000 free for each. The full comparison is on the [pricing page](/pricing), and Meta's charges are set out under [Meta charges](/pricing#meta-charges)."
     },
     {
       type: "h2",

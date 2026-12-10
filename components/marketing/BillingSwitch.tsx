@@ -1,7 +1,7 @@
 import React from "react";
 import { BillingPeriod, billingPeriods } from "@/lib/data/pricing";
 
-// Monthly · Every 3 months · Yearly, above the plans on /pricing. These are
+// Monthly · Quarterly · Yearly, above the plans on /pricing. These are
 // real radio buttons, so arrow keys and screen readers work as expected.
 const BillingSwitch = ({
   value,

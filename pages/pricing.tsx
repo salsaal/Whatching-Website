@@ -160,8 +160,8 @@ const YearlyNote = ({ className }: { className: string }) => (
 );
 
 const PricingPage = () => {
-  // Monthly by default, so the page first loads exactly as it always has.
-  const [period, setPeriod] = useState<BillingPeriod>("monthly");
+  // Opens on Yearly (owner's choice); Monthly and Quarterly are one tap away.
+  const [period, setPeriod] = useState<BillingPeriod>("yearly");
 
   return (
     <>
@@ -183,8 +183,8 @@ const PricingPage = () => {
                 description={
                   <>
                     Plans from ₹2,499 a month, plus GST, or less when you pay
-                    every 3 months or yearly. Meta&apos;s own message charges
-                    are passed on at 0% markup. Start your free{" "}
+                    quarterly or yearly. Meta&apos;s own message charges are
+                    passed on at 0% markup. Start your free{" "}
                     <span className="whitespace-nowrap">7-day</span> trial of
                     Pro. No card needed.
                   </>
@@ -387,10 +387,10 @@ const PricingPage = () => {
               className="text-sm text-center mt-6"
               style={{ color: "var(--text-secondary)" }}
             >
-              Plan prices are per month, plus 18% GST. Pay monthly, every 3
-              months or yearly. The Store add-on and contact packs are always
-              monthly, GST included. Cancel any time and your plan runs to the
-              end of the period you paid for.
+              Plan prices are per month, plus 18% GST. Pay monthly, quarterly or
+              yearly. The Store add-on and contact packs are always monthly, GST
+              included. Cancel any time and your plan runs to the end of the
+              period you paid for.
             </p>
           </div>
         </section>

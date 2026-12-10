@@ -36,7 +36,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs Interakt: what is the short answer?" },
     {
       type: "p",
-      text: "Interakt includes unlimited agents and unlimited contacts on every plan, has Shopify, catalogue and payment tools, and sells a separate sales CRM. Whatching passes Meta's message charges on at 0% markup, includes AI usage in each plan, and puts WhatsApp and Instagram automation together on its Pro plan. Both cost less per month if you pay every 3 months or yearly. Whatching has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro. It limits team members, so a large team may fit Interakt's plans better."
+      text: "Interakt includes unlimited agents and unlimited contacts on every plan, has Shopify, catalogue and payment tools, and sells a separate sales CRM. Whatching passes Meta's message charges on at 0% markup, includes AI usage in each plan, and puts WhatsApp and Instagram automation together on its Pro plan. Both cost less per month if you pay quarterly or yearly. Whatching has unlimited contacts, with a sending list of 10,000 on Basic and 25,000 on Pro. It limits team members, so a large team may fit Interakt's plans better."
     },
     {
       type: "h2",
@@ -54,9 +54,9 @@ const post: BlogPost = {
           `Starter ₹999 (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799, Enterprise on request. Shown as '+taxes'. ${src}`
         ],
         [
-          "Prices for paying every 3 months or yearly",
-          "Every 3 months: Basic ₹6,897, Pro ₹11,097. Yearly: Basic ₹25,188, Pro ₹40,788. Plus 18% GST.",
-          `Every 3 months: Starter ₹3,499, Growth ₹7,699, Advanced ₹10,499. Yearly: Starter ₹11,999, Growth ₹26,399, Advanced ₹35,999. Plus taxes. ${src}`
+          "Prices for paying quarterly or yearly",
+          "Quarterly: Basic ₹6,897, Pro ₹11,097. Yearly: Basic ₹25,188, Pro ₹40,788. Plus 18% GST.",
+          `Quarterly: Starter ₹3,499, Growth ₹7,699, Advanced ₹10,499. Yearly: Starter ₹11,999, Growth ₹26,399, Advanced ₹35,999. Plus taxes. ${src}`
         ],
         [
           "Meta message charges",
@@ -105,8 +105,8 @@ const post: BlogPost = {
         ],
         [
           "Billing terms",
-          "Monthly, every 3 months or yearly. Yearly plans are paid by card.",
-          `Monthly, every 3 months (save 8%) or yearly (save 20%). ${src}`
+          "Monthly, quarterly or yearly. Yearly plans are paid by card.",
+          `Monthly, quarterly (save 8%) or yearly (save 20%). ${src}`
         ]
       ]
     },
@@ -217,7 +217,7 @@ const post: BlogPost = {
     {
       question: "Can I pay yearly for Whatching?",
       answer:
-        "Yes. Whatching Basic is ₹25,188 a year (₹2,099 a month) and Pro is ₹40,788 a year (₹3,399 a month), plus 18% GST, paid by card. You can also pay every 3 months. Interakt offers the same choice, with 8% off for paying every 3 months and 20% off for paying yearly."
+        "Yes. Whatching Basic is ₹25,188 a year (₹2,099 a month) and Pro is ₹40,788 a year (₹3,399 a month), plus 18% GST, paid by card. You can also pay quarterly. Interakt offers the same choice, with 8% off for paying quarterly and 20% off for paying yearly."
     },
     {
       question: "Do both tools handle Instagram?",

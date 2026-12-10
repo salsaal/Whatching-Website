@@ -184,7 +184,7 @@ const post: BlogPost = {
         "**Automation with a way out.** A chatbot builder and AI agent are useful only if they hand chats to a person when needed. Whatching's do both.",
         "**Reports you can act on.** Look for broadcast results, button clicks, which ads bring chats and what Meta has charged.",
         "**Keeping your app.** If you rely on the WhatsApp Business app, ask whether the provider supports coexistence on the same number.",
-        "**Fair terms.** Look for a free trial and clear billing. Whatching lets you pay monthly, every 3 months or yearly, and if you cancel, your plan runs to the end of the period you paid for."
+        "**Fair terms.** Look for a free trial and clear billing. Whatching lets you pay monthly, quarterly or yearly, and if you cancel, your plan runs to the end of the period you paid for."
       ]
     },
     { type: "embed", name: "trial" },

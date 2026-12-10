@@ -41,7 +41,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs Wati: what is the short answer?" },
     {
       type: "p",
-      text: "Wati brings WhatsApp, Instagram, Facebook, TikTok, webchat, RCS and calling into one inbox, routes chats automatically on its higher plans, and connects to tools like Shopify, HubSpot and Salesforce. Before tax, Whatching costs less at both levels whether you pay monthly, every 3 months or yearly. It passes Meta's message charges on at 0% markup and includes Instagram automation on Pro. Whatching has no automatic routing or CRM. It connects a WooCommerce store as a ₹499/month add-on, GST included."
+      text: "Wati brings WhatsApp, Instagram, Facebook, TikTok, webchat, RCS and calling into one inbox, routes chats automatically on its higher plans, and connects to tools like Shopify, HubSpot and Salesforce. Before tax, Whatching costs less at both levels whether you pay monthly, quarterly or yearly. It passes Meta's message charges on at 0% markup and includes Instagram automation on Pro. Whatching has no automatic routing or CRM. It connects a WooCommerce store as a ₹499/month add-on, GST included."
     },
     {
       type: "h2",
@@ -59,9 +59,9 @@ const post: BlogPost = {
           `Growth ₹2,999, Pro ₹6,499, Business ₹18,499 a month. The page does not say whether tax is included. ${src}`
         ],
         [
-          "Prices for paying every 3 months or yearly",
-          "Per month, billed every 3 months: Basic ₹2,299, Pro ₹3,699. Per month, billed yearly: Basic ₹2,099, Pro ₹3,399. Plus 18% GST.",
-          `Per month, billed every 3 months: Growth ₹2,699, Pro ₹5,799, Business ₹16,799. Per month, billed yearly: Growth ₹2,199, Pro ₹4,899, Business ₹14,799. ${src}`
+          "Prices for paying quarterly or yearly",
+          "Per month, billed quarterly: Basic ₹2,299, Pro ₹3,699. Per month, billed yearly: Basic ₹2,099, Pro ₹3,399. Plus 18% GST.",
+          `Per month, billed quarterly: Growth ₹2,699, Pro ₹5,799, Business ₹16,799. Per month, billed yearly: Growth ₹2,199, Pro ₹4,899, Business ₹14,799. ${src}`
         ],
         [
           "Meta message charges",
@@ -110,8 +110,8 @@ const post: BlogPost = {
         ],
         [
           "Billing terms",
-          "Monthly, every 3 months or yearly. Yearly plans are paid by card.",
-          `Monthly, every 3 months or yearly. No cancellation fees, and no refunds on existing subscriptions or credits. Bank transfer on yearly plans only. ${src}`
+          "Monthly, quarterly or yearly. Yearly plans are paid by card.",
+          `Monthly, quarterly or yearly. No cancellation fees, and no refunds on existing subscriptions or credits. Bank transfer on yearly plans only. ${src}`
         ]
       ]
     },

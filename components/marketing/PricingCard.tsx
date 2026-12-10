@@ -11,7 +11,7 @@ import { PRODUCT_APP_URL } from "@/lib/data/nav";
 
 // A plan card on /pricing: price, button, then the plan's six highlights.
 // Everything else is in the comparison table below the cards. For paying
-// every 3 months or yearly, the price is per month, then the exact bill and
+// quarterly or yearly, the price is per month, then the exact bill and
 // the saving in rupees.
 const PricingCard = ({
   plan,
@@ -93,7 +93,7 @@ const PricingCard = ({
           ) : price.bill ? (
             <>
               {rupees(price.bill)} billed{" "}
-              <span className="whitespace-nowrap">{price.every} + GST</span>
+              <span className="whitespace-nowrap">{price.billed} + GST</span>
             </>
           ) : (
             "plus 18% GST"

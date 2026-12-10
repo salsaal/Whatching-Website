@@ -2,7 +2,7 @@
 
 > Whatching is WhatsApp Business API and Instagram messaging software for small businesses in India. It is built on Meta's official WhatsApp Business Platform. Businesses use it to send broadcasts with Meta-approved templates, build chatbots with a drag-and-drop builder, run an AI agent that answers from their own documents, website and FAQs, reply as a team from one shared inbox, automate Instagram comments, DMs and story replies, and see results in an analytics dashboard.
 
-Plans are priced per month in Indian rupees, plus 18% GST: Basic ₹2,499, Pro ₹3,999 (includes Instagram automation), Enterprise custom. Meta's own per-message charges are passed on at 0% markup. There is a free 7-day trial of Pro with no card needed. Plans can be paid monthly, every 3 months or yearly; paying for longer lowers the monthly price. Businesses can keep using the WhatsApp Business app on the same number (coexistence).
+Plans are priced per month in Indian rupees, plus 18% GST: Basic ₹2,499, Pro ₹3,999 (includes Instagram automation), Enterprise custom. Meta's own per-message charges are passed on at 0% markup. There is a free 7-day trial of Pro with no card needed. Plans can be paid monthly, quarterly or yearly; paying for longer lowers the monthly price. Businesses can keep using the WhatsApp Business app on the same number (coexistence).
 
 ## Product
 - [Features](https://www.whatching.com/features): every feature, grouped by WhatsApp, Instagram, and team and insights

@@ -37,7 +37,7 @@ const post: BlogPost = {
     { type: "h2", text: "Whatching vs AiSensy: what is the short answer?" },
     {
       type: "p",
-      text: "AiSensy has a Free Forever plan, a ₹1,500 Basic plan, unlimited contacts, five agents on Basic, Shopify and WooCommerce integrations, and Android and iOS apps. Its chatbot builder and AI agent are sold as add-ons. Whatching includes the chatbot builder and AI usage in every plan, passes Meta's message charges on at 0% markup and adds Instagram automation on Pro. Whatching has no free plan. Both cost less per month if you pay every 3 months or yearly."
+      text: "AiSensy has a Free Forever plan, a ₹1,500 Basic plan, unlimited contacts, five agents on Basic, Shopify and WooCommerce integrations, and Android and iOS apps. Its chatbot builder and AI agent are sold as add-ons. Whatching includes the chatbot builder and AI usage in every plan, passes Meta's message charges on at 0% markup and adds Instagram automation on Pro. Whatching has no free plan. Both cost less per month if you pay quarterly or yearly."
     },
     {
       type: "h2",
@@ -55,9 +55,9 @@ const post: BlogPost = {
           `Free Forever ₹0, Basic ₹1,500, Pro ₹3,200, Premium ₹9,100, Unlimited ₹45,000, Enterprise custom. The page does not say whether GST is included. ${src}`
         ],
         [
-          "Prices for paying every 3 months or yearly",
-          "Every 3 months: Basic ₹6,897, Pro ₹11,097. Yearly: Basic ₹25,188, Pro ₹40,788. Plus 18% GST.",
-          `Every 3 months saves 5% and yearly saves 10%. Yearly: Basic ₹16,200, Pro ₹34,560, Premium ₹98,280. ${src}`
+          "Prices for paying quarterly or yearly",
+          "Quarterly: Basic ₹6,897, Pro ₹11,097. Yearly: Basic ₹25,188, Pro ₹40,788. Plus 18% GST.",
+          `Quarterly saves 5% and yearly saves 10%. Yearly: Basic ₹16,200, Pro ₹34,560, Premium ₹98,280. ${src}`
         ],
         [
           "Meta message charges",
@@ -106,8 +106,8 @@ const post: BlogPost = {
         ],
         [
           "Billing terms",
-          "Monthly, every 3 months or yearly. Yearly plans are paid by card.",
-          `Monthly, every 3 months or yearly. All billing is pre-paid. Upgrades and downgrades are pro-rata. ${src}`
+          "Monthly, quarterly or yearly. Yearly plans are paid by card.",
+          `Monthly, quarterly or yearly. All billing is pre-paid. Upgrades and downgrades are pro-rata. ${src}`
         ]
       ]
     },

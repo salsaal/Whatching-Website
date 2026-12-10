@@ -139,7 +139,7 @@ const post: BlogPost = {
       items: [
         "How long is the free trial, and which plan does it cover?",
         "Do you need to add a card to start?",
-        "Is billing monthly, every 3 months or yearly, and how big is the discount for paying upfront?",
+        "Is billing monthly, quarterly or yearly, and how big is the discount for paying upfront?",
         "Can you cancel at any time, and are unused months or prepaid credits refunded?",
         "Do upgrades and downgrades take effect straight away or at the end of the billing cycle?"
       ]
@@ -207,7 +207,7 @@ const post: BlogPost = {
         ],
         [
           "Trial and contract",
-          "Free 7-day trial of Pro, no card needed. Pay monthly, every 3 months or yearly; yearly plans are paid by card."
+          "Free 7-day trial of Pro, no card needed. Pay monthly, quarterly or yearly; yearly plans are paid by card."
         ],
         [
           "Support",
