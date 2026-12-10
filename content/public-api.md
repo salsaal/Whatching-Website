@@ -4,7 +4,7 @@ Send WhatsApp messages and login codes, and keep your contacts in sync, from you
 
 Base URL: `https://api.whatching.com/api/public/v1`
 
-The API is included in the **Pro** plan.
+The API is included in the **Pro** and **Enterprise** plans.
 
 ---
 
