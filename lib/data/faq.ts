@@ -131,7 +131,7 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "What payment methods are supported?",
         answer:
-          "You can pay with a card or from your bank account at checkout. Yearly plans are paid by card (Visa or Mastercard), and your bank may ask you to approve each yearly payment."
+          "Monthly and every 3 months: card or UPI. Yearly: card (Visa or Mastercard), and your bank may ask you to approve each yearly payment."
       }
     ]
   }
