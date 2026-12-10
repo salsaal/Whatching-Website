@@ -3,6 +3,30 @@ export interface FeatureGroup {
   items: string[];
 }
 
+// How often a plan is paid for. Monthly is the default and the price the
+// rest of the site quotes. On the site, say "every 3 months", never
+// "quarterly".
+export type BillingPeriod = "monthly" | "every-3-months" | "yearly";
+
+export const billingPeriods: {
+  id: BillingPeriod;
+  label: string;
+  /** How often the bill comes: "₹6,897 billed every 3 months". */
+  every?: string;
+}[] = [
+  { id: "monthly", label: "Monthly" },
+  { id: "every-3-months", label: "Every 3 months", every: "every 3 months" },
+  { id: "yearly", label: "Yearly", every: "yearly" }
+];
+
+// The price for paying every 3 months or yearly: a per-month price, the exact
+// bill and the saving against paying monthly, in rupees (never a percentage).
+export interface PeriodPrice {
+  perMonth: number;
+  bill: number;
+  save: number;
+}
+
 export interface PricingPlan {
   id: string;
   name: string;
@@ -15,6 +39,8 @@ export interface PricingPlan {
   features: string[];
   featureGroups?: FeatureGroup[];
   comingSoon?: string[];
+  /** Basic and Pro only. Owner's figures, 10 December 2026. */
+  periodPrices?: Partial<Record<BillingPeriod, PeriodPrice>>;
 }
 
 // Plan data as provided by Whatching — kept as source of truth.
@@ -24,6 +50,10 @@ export const pricingPlans: PricingPlan[] = [
     name: "Basic",
     tagline: "For small businesses getting started on WhatsApp.",
     monthlyPrice: 2499,
+    periodPrices: {
+      "every-3-months": { perMonth: 2299, bill: 6897, save: 600 },
+      yearly: { perMonth: 2099, bill: 25188, save: 4800 }
+    },
     currency: "₹",
     ctaLabel: "Get started",
     ctaHref: "app",
@@ -53,6 +83,10 @@ export const pricingPlans: PricingPlan[] = [
     name: "Pro",
     tagline: "More automation and Instagram for growing businesses.",
     monthlyPrice: 3999,
+    periodPrices: {
+      "every-3-months": { perMonth: 3699, bill: 11097, save: 900 },
+      yearly: { perMonth: 3399, bill: 40788, save: 7200 }
+    },
     currency: "₹",
     recommended: true,
     ctaLabel: "Start free trial",
@@ -144,6 +178,25 @@ export const highlightsFor = (plan: PricingPlan) => {
   return pool.filter((feature) => wanted.includes(feature));
 };
 
+// What a plan card shows for a billing period: null for Enterprise (custom),
+// the monthly price alone, or the per-month price with the bill and saving.
+export const priceFor = (
+  plan: PricingPlan,
+  period: BillingPeriod
+): (Partial<PeriodPrice> & { perMonth: number; every?: string }) | null => {
+  if (plan.monthlyPrice === null) return null;
+  const p = period === "monthly" ? undefined : plan.periodPrices?.[period];
+  if (!p) return { perMonth: plan.monthlyPrice };
+  return {
+    ...p,
+    every: billingPeriods.find((b) => b.id === period)?.every
+  };
+};
+
+// Shown under the plans when Yearly is picked.
+export const yearlyPaymentNote =
+  "Paid by card (Visa or Mastercard). Your bank may ask you to approve each yearly payment.";
+
 // The store add-on, sold on top of Basic or Pro and included in Enterprise.
 // WooCommerce only for now; the Shopify app is not listed yet.
 export const storeAddon = {
@@ -221,9 +274,14 @@ export const pricingFaq = [
       "It's an add-on: ₹499/month (GST included) for one WooCommerce store. It's included in the free trial and in Enterprise. Your store stays connected if you turn it off; messages just pause. Shopify is coming soon."
   },
   {
+    question: "Can I pay every 3 months or yearly?",
+    answer:
+      "Yes, and the monthly price goes down. Basic is ₹2,299 a month when you pay every 3 months (₹6,897 each time) or ₹2,099 a month when you pay yearly (₹25,188). Pro is ₹3,699 a month every 3 months (₹11,097) or ₹3,399 a month yearly (₹40,788). Prices are plus 18% GST. Yearly plans are paid by card (Visa or Mastercard), and your bank may ask you to approve each yearly payment. The Store add-on and contact packs stay monthly."
+  },
+  {
     question: "Can I cancel anytime?",
     answer:
-      "Yes — there are no long-term contracts. If you cancel, your plan stays active until the end of the month you've paid for. That month isn't refunded."
+      "Yes. If you cancel, your plan stays active until the end of the period you've paid for: the month, the 3 months or the year. That period isn't refunded."
   },
   {
     question: "How does message pricing work?",

@@ -1,20 +1,24 @@
-import React from "react";
-import { Check, CheckCircle2, Minus, Store } from "lucide-react";
+import React, { useState } from "react";
+import { Check, CheckCircle2, CreditCard, Minus, Store } from "lucide-react";
 import Seo from "@/components/Seo/Seo";
 import { faqSchema, softwareApplicationSchema } from "@/lib/seo";
 import SiteShell from "@/components/marketing/SiteShell";
 import FaqAccordion from "@/components/marketing/FaqAccordion";
 import FinalCta from "@/components/marketing/FinalCta";
 import PricingCard from "@/components/marketing/PricingCard";
+import BillingSwitch from "@/components/marketing/BillingSwitch";
 import MetaCostCalculator from "@/components/marketing/MetaCostCalculator";
 import { Reveal, SectionHeading } from "@/components/marketing/Primitives";
 import {
+  BillingPeriod,
   metaConversationPricing,
   metaPricingSource,
+  priceFor,
   pricingFaq,
   pricingPlans,
   storeAddon,
-  contactPack
+  contactPack,
+  yearlyPaymentNote
 } from "@/lib/data/pricing";
 
 type Value = string | boolean;
@@ -140,7 +144,25 @@ const Cell = ({ value }: { value: Value }) => {
   return <span style={{ color: "var(--text-body)" }}>{value}</span>;
 };
 
+// How yearly plans are paid; shown when Yearly is picked.
+const YearlyNote = ({ className }: { className: string }) => (
+  <p
+    className={`text-sm text-center ${className}`}
+    style={{ color: "var(--text-secondary)" }}
+  >
+    <CreditCard
+      className="inline w-4 h-4 -mt-0.5 mr-1.5"
+      style={{ color: "var(--primary)" }}
+      aria-hidden
+    />
+    {yearlyPaymentNote}
+  </p>
+);
+
 const PricingPage = () => {
+  // Monthly by default, so the page first loads exactly as it always has.
+  const [period, setPeriod] = useState<BillingPeriod>("monthly");
+
   return (
     <>
       <Seo
@@ -160,8 +182,9 @@ const PricingPage = () => {
                 title="Flexible pricing for every business."
                 description={
                   <>
-                    Plans from ₹2,499 a month, plus GST. Meta&apos;s own message
-                    charges are passed on at 0% markup. Start your free{" "}
+                    Plans from ₹2,499 a month, plus GST, or less when you pay
+                    every 3 months or yearly. Meta&apos;s own message charges
+                    are passed on at 0% markup. Start your free{" "}
                     <span className="whitespace-nowrap">7-day</span> trial of
                     Pro. No card needed.
                   </>
@@ -173,13 +196,25 @@ const PricingPage = () => {
 
         <section className="pb-8">
           <div className="container-wide">
+            <div className="flex flex-col items-center mb-10">
+              <BillingSwitch value={period} onChange={setPeriod} />
+              {/* On phones the plans stack, so the yearly line goes here. */}
+              {period === "yearly" && (
+                <YearlyNote className="md:hidden mt-4 max-w-sm" />
+              )}
+            </div>
+
             <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto items-stretch">
               {pricingPlans.map((plan, i) => (
                 <Reveal key={plan.id} delay={i * 0.08}>
-                  <PricingCard plan={plan} />
+                  <PricingCard plan={plan} period={period} />
                 </Reveal>
               ))}
             </div>
+
+            {period === "yearly" && (
+              <YearlyNote className="hidden md:block mt-6 max-w-5xl mx-auto" />
+            )}
 
             {/* Contact packs, for a bigger sending list on Basic or Pro. */}
             <p
@@ -299,9 +334,12 @@ const PricingPage = () => {
                           className="block text-xs font-normal"
                           style={{ color: "var(--text-secondary)" }}
                         >
-                          {p.monthlyPrice === null
-                            ? "Custom"
-                            : `${p.currency}${p.monthlyPrice.toLocaleString("en-IN")}/month`}
+                          {(() => {
+                            const price = priceFor(p, period);
+                            return price === null
+                              ? "Custom"
+                              : `${p.currency}${price.perMonth.toLocaleString("en-IN")}/month`;
+                          })()}
                         </span>
                       </th>
                     ))}
@@ -349,9 +387,10 @@ const PricingPage = () => {
               className="text-sm text-center mt-6"
               style={{ color: "var(--text-secondary)" }}
             >
-              Plan prices are per month, plus 18% GST. The Store add-on price
-              includes GST. Billed monthly; cancel any time and your plan runs
-              to the end of the month you paid for.
+              Plan prices are per month, plus 18% GST. Pay monthly, every 3
+              months or yearly. The Store add-on and contact packs are always
+              monthly, GST included. Cancel any time and your plan runs to the
+              end of the period you paid for.
             </p>
           </div>
         </section>

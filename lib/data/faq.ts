@@ -121,15 +121,17 @@ export const faqCategories: FaqCategory[] = [
       {
         question: "Can I cancel?",
         answer:
-          "Yes. There are no long-term contracts. If you cancel, your plan stays active until the end of the month you've paid for. That month isn't refunded."
+          "Yes. If you cancel, your plan stays active until the end of the period you've paid for: the month, the 3 months or the year. That period isn't refunded."
       },
       {
-        question: "Do you offer yearly billing?",
-        answer: "Not at the moment. All plans are billed monthly."
+        question: "Can I pay every 3 months or yearly?",
+        answer:
+          "Yes, and the monthly price goes down. Basic is ₹2,299 a month when you pay every 3 months (₹6,897 each time) or ₹2,099 a month when you pay yearly (₹25,188). Pro is ₹3,699 a month every 3 months (₹11,097) or ₹3,399 a month yearly (₹40,788). Prices are plus 18% GST. The Store add-on and contact packs stay monthly."
       },
       {
         question: "What payment methods are supported?",
-        answer: "You can pay with a card or from your bank account at checkout."
+        answer:
+          "You can pay with a card or from your bank account at checkout. Yearly plans are paid by card (Visa or Mastercard), and your bank may ask you to approve each yearly payment."
       }
     ]
   }

@@ -1,13 +1,28 @@
 import React from "react";
 import Link from "next/link";
 import { Check } from "lucide-react";
-import { highlightsFor, PricingPlan } from "@/lib/data/pricing";
+import {
+  BillingPeriod,
+  highlightsFor,
+  priceFor,
+  PricingPlan
+} from "@/lib/data/pricing";
 import { PRODUCT_APP_URL } from "@/lib/data/nav";
 
 // A plan card on /pricing: price, button, then the plan's six highlights.
-// Everything else is in the comparison table below the cards.
-const PricingCard = ({ plan }: { plan: PricingPlan }) => {
+// Everything else is in the comparison table below the cards. For paying
+// every 3 months or yearly, the price is per month, then the exact bill and
+// the saving in rupees.
+const PricingCard = ({
+  plan,
+  period = "monthly"
+}: {
+  plan: PricingPlan;
+  period?: BillingPeriod;
+}) => {
   const features = highlightsFor(plan);
+  const price = priceFor(plan, period);
+  const rupees = (n: number) => `${plan.currency}${n.toLocaleString("en-IN")}`;
 
   return (
     <div
@@ -48,7 +63,7 @@ const PricingCard = ({ plan }: { plan: PricingPlan }) => {
         className="mb-7 pb-7 border-b"
         style={{ borderColor: "var(--border-light)" }}
       >
-        {plan.monthlyPrice === null ? (
+        {price === null ? (
           <span
             className="text-4xl font-extrabold"
             style={{ color: "var(--text-primary)", letterSpacing: "-0.02em" }}
@@ -61,8 +76,7 @@ const PricingCard = ({ plan }: { plan: PricingPlan }) => {
               className="text-4xl font-extrabold"
               style={{ color: "var(--text-primary)", letterSpacing: "-0.02em" }}
             >
-              {plan.currency}
-              {plan.monthlyPrice.toLocaleString("en-IN")}
+              {rupees(price.perMonth)}
             </span>
             <span
               className="text-sm font-medium"
@@ -74,10 +88,28 @@ const PricingCard = ({ plan }: { plan: PricingPlan }) => {
           </>
         )}
         <p className="text-xs mt-2" style={{ color: "var(--text-secondary)" }}>
-          {plan.monthlyPrice === null
-            ? "Priced to your volume"
-            : "plus 18% GST"}
+          {price === null ? (
+            "Priced to your volume"
+          ) : price.bill ? (
+            <>
+              {rupees(price.bill)} billed{" "}
+              <span className="whitespace-nowrap">{price.every} + GST</span>
+            </>
+          ) : (
+            "plus 18% GST"
+          )}
         </p>
+        {price?.save ? (
+          <span
+            className="inline-block mt-2.5 text-xs font-semibold px-2.5 py-1 rounded-full"
+            style={{
+              background: "var(--accent-wash)",
+              color: "var(--primary-dark)"
+            }}
+          >
+            Save {rupees(price.save)}
+          </span>
+        ) : null}
       </div>
 
       <Link
