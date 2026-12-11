@@ -24,7 +24,7 @@ const post: BlogPost = {
     versus: "Interakt"
   },
   date: "2026-11-19",
-  updated: "2026-12-10",
+  updated: "2026-12-11",
   keyword: "interakt alternative",
   summary:
     "Interakt suits businesses that want unlimited agents, Shopify and payment tools, and a sales CRM. Whatching suits businesses that want Meta's message charges at 0% markup, AI usage included in the plan, and WhatsApp and Instagram automation together on one ₹3,999 Pro plan. Interakt prices below were checked on 19 November 2026.",
@@ -150,7 +150,7 @@ const post: BlogPost = {
         `**Online stores.** Interakt lists a Shopify integration with order updates, abandoned checkout reminders and cash-on-delivery to prepaid flows, plus WhatsApp catalogues, a checkout bot and WhatsApp Pay ${src}. Whatching connects one WooCommerce store as a ₹499/month add-on, GST included, for order confirmations, cash-on-delivery confirmations and cart reminders; Enterprise includes it. Shopify is coming soon.`,
         `**Sales teams.** Interakt sells a Sales CRM with pipelines and automatic assignment of new leads ${src}. Whatching has no CRM or sales pipeline.`,
         `**Automatic chat assignment.** Interakt's Advanced plan assigns chats automatically ${src}. Whatching assigns chats manually.`,
-        `**Extra channels and tools.** Interakt lists WhatsApp Forms, conversion tracking through custom events, outbound calling from the inbox on Advanced, RCS on Enterprise and over 60 integrations ${src}. Whatching does not have conversion tracking or WhatsApp Forms yet.`,
+        `**Extra channels and tools.** Interakt lists WhatsApp Forms, conversion tracking through custom events, outbound calling from the inbox on Advanced, RCS on Enterprise and over 60 integrations ${src}. Whatching does not have conversion tracking. It has WhatsApp Forms on Pro.`,
         `**Phone access.** Interakt's pricing page links to apps on the App Store and Google Play ${src}. Whatching has no mobile app.`
       ]
     },

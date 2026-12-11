@@ -101,7 +101,7 @@ export const pricingPlans: PricingPlan[] = [
       "Up to 2 WhatsApp numbers",
       "Owner + 5 team members",
       "AI usage included: 3M",
-      "API and WhatsApp login codes (send and verify one-time codes)"
+      "API and WhatsApp login codes"
     ],
     featureGroups: [
       {
@@ -113,9 +113,13 @@ export const pricingPlans: PricingPlan[] = [
           "Instagram AI agent",
           "Automatic replies to Instagram comments"
         ]
+      },
+      {
+        // Live since 10 Dec 2026, on Pro and Enterprise.
+        heading: "WhatsApp",
+        items: ["WhatsApp Forms"]
       }
-    ],
-    comingSoon: ["WhatsApp Forms"]
+    ]
   },
   {
     id: "enterprise",
@@ -158,9 +162,10 @@ const highlightNames: Record<string, string[]> = {
     "25,000 in your sending list",
     "Up to 2 WhatsApp numbers",
     "Owner + 5 team members",
-    "API and WhatsApp login codes (send and verify one-time codes)",
+    "API and WhatsApp login codes",
     "Instagram automations",
-    "Instagram AI agent"
+    "Instagram AI agent",
+    "WhatsApp Forms"
   ],
   enterprise: [
     "Everything in Pro",
