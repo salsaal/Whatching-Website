@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Check, CheckCircle2, CreditCard, Minus, Store } from "lucide-react";
+import { Check, CheckCircle2, Minus, Store } from "lucide-react";
 import Seo from "@/components/Seo/Seo";
 import { faqSchema, softwareApplicationSchema } from "@/lib/seo";
 import SiteShell from "@/components/marketing/SiteShell";
@@ -7,6 +7,7 @@ import FaqAccordion from "@/components/marketing/FaqAccordion";
 import FinalCta from "@/components/marketing/FinalCta";
 import PricingCard from "@/components/marketing/PricingCard";
 import BillingSwitch from "@/components/marketing/BillingSwitch";
+import YearlyNote from "@/components/marketing/YearlyNote";
 import MetaCostCalculator from "@/components/marketing/MetaCostCalculator";
 import { Reveal, SectionHeading } from "@/components/marketing/Primitives";
 import {
@@ -17,8 +18,7 @@ import {
   pricingFaq,
   pricingPlans,
   storeAddon,
-  contactPack,
-  yearlyPaymentNote
+  contactPack
 } from "@/lib/data/pricing";
 
 type Value = string | boolean;
@@ -69,7 +69,8 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
         label: "API and WhatsApp login codes",
         values: [false, true, true]
       },
-      { label: "WhatsApp Forms", values: [false, true, true] }
+      { label: "WhatsApp Forms", values: [false, true, true] },
+      { label: "WhatsApp bookings", values: [false, true, true] }
     ]
   },
   {
@@ -148,21 +149,6 @@ const Cell = ({ value }: { value: Value }) => {
   }
   return <span style={{ color: "var(--text-body)" }}>{value}</span>;
 };
-
-// How yearly plans are paid; shown when Yearly is picked.
-const YearlyNote = ({ className }: { className: string }) => (
-  <p
-    className={`text-sm text-center ${className}`}
-    style={{ color: "var(--text-secondary)" }}
-  >
-    <CreditCard
-      className="inline w-4 h-4 -mt-0.5 mr-1.5"
-      style={{ color: "var(--primary)" }}
-      aria-hidden
-    />
-    {yearlyPaymentNote}
-  </p>
-);
 
 const PricingPage = () => {
   // Opens on Yearly (owner's choice); Monthly and Quarterly are one tap away.

@@ -3,8 +3,8 @@ export interface FeatureGroup {
   items: string[];
 }
 
-// How often a plan is paid for. /pricing opens on Yearly; the rest of the
-// site quotes the monthly price.
+// How often a plan is paid for. /pricing and the home page plans open on
+// Yearly; the rest of the site quotes the monthly price.
 export type BillingPeriod = "monthly" | "quarterly" | "yearly";
 
 export const billingPeriods: {
@@ -115,9 +115,10 @@ export const pricingPlans: PricingPlan[] = [
         ]
       },
       {
-        // Live since 10 Dec 2026, on Pro and Enterprise.
+        // Forms live since 10 Dec 2026, bookings since 13 Dec, on Pro and
+        // Enterprise. Booking reminders aren't live yet: don't mention them.
         heading: "WhatsApp",
-        items: ["WhatsApp Forms"]
+        items: ["WhatsApp Forms", "WhatsApp bookings"]
       }
     ]
   },
@@ -165,7 +166,8 @@ const highlightNames: Record<string, string[]> = {
     "API and WhatsApp login codes",
     "Instagram automations",
     "Instagram AI agent",
-    "WhatsApp Forms"
+    "WhatsApp Forms",
+    "WhatsApp bookings"
   ],
   enterprise: [
     "Everything in Pro",
