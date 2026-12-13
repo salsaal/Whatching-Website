@@ -1,6 +1,8 @@
 // Industry pages. Every line describes what Whatching does today: no store
-// integrations, no automatic routing, no booking or payment inside Whatching,
-// and no performance figures. Examples use fictional businesses.
+// integrations, no automatic routing, no payment inside Whatching, and no
+// performance figures. Bookings (Pro and Enterprise, live 13 Dec 2026): the
+// customer picks a free time in WhatsApp and it's confirmed straight away;
+// no outside calendar sync, and no reminders yet. Examples use fictional businesses.
 
 export interface IndustryStep {
   title: string;
@@ -599,7 +601,7 @@ export const industries: Industry[] = [
       {
         question: "Does Whatching book appointments in our system?",
         answer:
-          "No. Whatching doesn't connect to booking software. Patients ask on WhatsApp, and your team confirms the slot and sends a confirmation or reminder template."
+          "Whatching doesn't connect to outside booking software. On the Pro plan, patients can book with you inside WhatsApp instead: they pick a free time, the booking is confirmed straight away, and your team sees it on the Bookings page."
       },
       {
         question: "What does a reminder cost to send?",
@@ -730,7 +732,7 @@ export const industries: Industry[] = [
       {
         question: "Can Whatching take bookings for me?",
         answer:
-          "No. Chatbots and the AI agent collect the details, like dates, destination and group size, and your team confirms the booking."
+          "For appointments, yes, on the Pro plan. A customer can pick a free time in WhatsApp, for example for a call or a visit to your office, and it's booked straight away. Trip bookings work differently: chatbots and the AI agent collect the dates, destination and group size, and your team confirms the trip. Whatching doesn't sync with outside calendars."
       },
       {
         question: "Can I promote seasonal packages?",

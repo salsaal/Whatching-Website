@@ -14,7 +14,7 @@ const post: BlogPost = {
     small: "Most businesses do best with both, and a hand-over to a person"
   },
   date: "2026-06-22",
-  updated: "2026-11-19",
+  updated: "2026-12-13",
   keyword: "whatsapp ai chatbot",
   summary:
     "A scripted bot follows the menus, buttons and keywords you set up, so its replies are fixed and predictable. A WhatsApp AI chatbot reads the customer's question in their own words and answers from your documents, website and FAQs. Most small businesses do best with both: a menu for common tasks, AI for open questions, and a clear hand-over to a person.",
@@ -218,7 +218,7 @@ const post: BlogPost = {
     {
       question: "Can the AI chatbot take bookings or payments?",
       answer:
-        "Keep bookings and payments with your team. Whatching's AI agent answers questions from your documents, website and FAQs and hands the chat to a person when needed. A teammate then confirms the booking or shares payment details, which keeps the final decision with someone who can check availability."
+        "Bookings, yes, on Whatching's Pro plan: the customer opens a booking form in the chat, picks a free time, and the booking is confirmed straight away. Only times that are really free are shown, and your team sees every booking in Whatching. Payments stay with your team: the AI agent answers questions from your documents, website and FAQs, hands the chat to a person when needed, and a teammate shares the payment details."
     },
     {
       question: "Do I need to know coding to build a WhatsApp chatbot?",
