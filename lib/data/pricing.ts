@@ -115,10 +115,10 @@ export const pricingPlans: PricingPlan[] = [
         ]
       },
       {
-        // Forms live since 10 Dec 2026, bookings since 13 Dec, on Pro and
-        // Enterprise. Booking reminders aren't live yet: don't mention them.
+        // Forms live since 10 Dec 2026, bookings and booking reminders since
+        // 13 Dec, on Pro and Enterprise. No outside calendar sync.
         heading: "WhatsApp",
-        items: ["WhatsApp Forms", "WhatsApp bookings"]
+        items: ["WhatsApp Forms", "WhatsApp bookings with reminders"]
       }
     ]
   },
@@ -167,7 +167,7 @@ const highlightNames: Record<string, string[]> = {
     "Instagram automations",
     "Instagram AI agent",
     "WhatsApp Forms",
-    "WhatsApp bookings"
+    "WhatsApp bookings with reminders"
   ],
   enterprise: [
     "Everything in Pro",

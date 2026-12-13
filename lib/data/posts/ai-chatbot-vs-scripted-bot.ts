@@ -218,7 +218,7 @@ const post: BlogPost = {
     {
       question: "Can the AI chatbot take bookings or payments?",
       answer:
-        "Bookings, yes, on Whatching's Pro plan: the customer opens a booking form in the chat, picks a free time, and the booking is confirmed straight away. Only times that are really free are shown, and your team sees every booking in Whatching. Payments stay with your team: the AI agent answers questions from your documents, website and FAQs, hands the chat to a person when needed, and a teammate shares the payment details."
+        "Bookings, yes, on Whatching's Pro plan: the customer opens a booking form in the chat, picks a free time, and the booking is confirmed straight away. Only times that are really free are shown, a WhatsApp reminder goes out before the time, and your team sees every booking in Whatching. Payments stay with your team: the AI agent answers questions from your documents, website and FAQs, hands the chat to a person when needed, and a teammate shares the payment details."
     },
     {
       question: "Do I need to know coding to build a WhatsApp chatbot?",

@@ -70,7 +70,7 @@ const comparisonGroups: { heading: string; rows: Row[] }[] = [
         values: [false, true, true]
       },
       { label: "WhatsApp Forms", values: [false, true, true] },
-      { label: "WhatsApp bookings", values: [false, true, true] }
+      { label: "WhatsApp bookings with reminders", values: [false, true, true] }
     ]
   },
   {

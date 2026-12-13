@@ -1,8 +1,8 @@
 // Industry pages. Every line describes what Whatching does today: no store
 // integrations, no automatic routing, no payment inside Whatching, and no
 // performance figures. Bookings (Pro and Enterprise, live 13 Dec 2026): the
-// customer picks a free time in WhatsApp and it's confirmed straight away;
-// no outside calendar sync, and no reminders yet. Examples use fictional businesses.
+// customer picks a free time in WhatsApp and it's confirmed straight away,
+// with an automatic reminder; no outside calendar sync. Examples use fictional businesses.
 
 export interface IndustryStep {
   title: string;
@@ -601,7 +601,7 @@ export const industries: Industry[] = [
       {
         question: "Does Whatching book appointments in our system?",
         answer:
-          "Whatching doesn't connect to outside booking software. On the Pro plan, patients can book with you inside WhatsApp instead: they pick a free time, the booking is confirmed straight away, and your team sees it on the Bookings page."
+          'Whatching doesn\'t connect to outside booking software. On the Pro plan, patients can book with you inside WhatsApp instead: they pick a free time, the booking is confirmed straight away, and your team sees it on the Bookings page. Patients get a WhatsApp reminder a day before, or 2 hours before if you prefer, and can tap "I can’t make it" to free the slot.'
       },
       {
         question: "What does a reminder cost to send?",
@@ -732,7 +732,7 @@ export const industries: Industry[] = [
       {
         question: "Can Whatching take bookings for me?",
         answer:
-          "For appointments, yes, on the Pro plan. A customer can pick a free time in WhatsApp, for example for a call or a visit to your office, and it's booked straight away. Trip bookings work differently: chatbots and the AI agent collect the dates, destination and group size, and your team confirms the trip. Whatching doesn't sync with outside calendars."
+          "For appointments, yes, on the Pro plan. A customer can pick a free time in WhatsApp, for example for a call or a visit to your office, and it's booked straight away, with a WhatsApp reminder before the time. Trip bookings work differently: chatbots and the AI agent collect the dates, destination and group size, and your team confirms the trip. Whatching doesn't sync with outside calendars."
       },
       {
         question: "Can I promote seasonal packages?",
