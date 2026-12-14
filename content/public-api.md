@@ -284,7 +284,3 @@ Use the raw body exactly as received, before any JSON parsing.
 - If 50 events in a row can't be delivered, we turn the webhook off and tell the workspace owner. Fix your server and turn it back on in Settings.
 - **Settings → Webhooks** shows the last 50 deliveries with your server's answer. Deliveries are kept for 30 days.
 - Rotating the secret replaces it immediately.
-
-## Coming next
-
-- **More API:** read conversations and send replies from your own tools; Bookings and Forms reading.
