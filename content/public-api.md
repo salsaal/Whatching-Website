@@ -222,6 +222,69 @@ Add `Idempotency-Key: <your own id>` to a send (`/messages/template`, `/messages
 | 429 | Too many requests |
 | 5xx | Our side. Retry with the same Idempotency-Key |
 
+## 9. Webhooks (we call your server)
+
+Add a webhook in **Settings → Webhooks**: your address (must start with `https://`) and the events you want. You get a **signing secret** once (starts with `whsec_`); keep it on your server. Up to 5 webhooks per workspace.
+
+Each event is a `POST` with a JSON body:
+
+```json
+{
+  "id": "6b1f…",
+  "event": "message.received",
+  "createdAt": "2026-12-13T10:15:00.000Z",
+  "workspaceId": "6a74…",
+  "data": { … }
+}
+```
+
+| Event | When | `data` |
+|---|---|---|
+| `message.received` | A customer sent a message | `message` (`id`, `whatsappMessageId`, `type`, `text`, `at`), `contact`, `conversationId` |
+| `message.status` | A message you sent was `sent`, `delivered`, `read` or `failed` | `message` (`id`, `whatsappMessageId`, `status`, `at`, and `error` with `code` and `reason` when failed), `contactId`, `conversationId` |
+| `contact.created` | A new contact | `contact` |
+| `contact.opted_out` | A contact turned off messages | `contact` |
+| `contact.opted_in` | A contact turned messages back on | `contact` |
+| `form.submitted` | A form was filled in | `form` (`id`, `name`), `answers` (`key`, `label`, `value`), `bookingId`, `contact`, `conversationId` |
+| `booking.created` | A new booking | `booking` |
+| `booking.updated` | A booking was marked done, didn't come, cancelled (`cancelledBy`: `customer` or `team`) or brought back, or its note changed | `booking` |
+| `conversation.handed_to_team` | The bot handed a chat to your team | `conversationId`, `contact`, `reason` |
+
+`contact` is `{ "id", "phone", "name", "tags" }` (`phone` is `+` and digits, or `null` for a WhatsApp username without a number). `booking` has `id`, `formId`, `status`, `startAt`, `endAt`, `when`, `summary`, `serviceName`, `partySize`, `name`, `phoneNumber`, `note`, `answers`, `contactId`, `conversationId`, `cancelledBy`, `createdAt`.
+
+The **Send test** button sends a `ping` event.
+
+### Check the signature
+
+Every request has these headers:
+
+- `Whatching-Signature: t=<unix seconds>,v1=<hex>`
+- `Whatching-Event: <event>`
+- `Whatching-Delivery: <id>` (the same as `id` in the body)
+
+`v1` is HMAC-SHA256 of `<t>.<raw body>` with your signing secret. Compare it with a constant-time check, and reject a `t` older than 5 minutes.
+
+```js
+const crypto = require('crypto');
+function isFromWhatching(rawBody, header, secret) {
+  const { t, v1 } = Object.fromEntries(header.split(',').map((part) => part.split('=')));
+  if (Math.abs(Date.now() / 1000 - Number(t)) > 300) return false;
+  const expected = crypto.createHmac('sha256', secret).update(`${t}.${rawBody}`).digest('hex');
+  return v1.length === expected.length && crypto.timingSafeEqual(Buffer.from(v1), Buffer.from(expected));
+}
+```
+
+Use the raw body exactly as received, before any JSON parsing.
+
+### Answering and retries
+
+- Answer with any `2xx` within **10 seconds**. Do the slow work after answering.
+- Anything else (or no answer) is retried up to 8 times over about 4 hours (1, 2, 4 … 64 minutes apart).
+- The same event can arrive twice, and events can arrive out of order. Use `id` to skip ones you already handled, and `createdAt` / `message.at` to order them.
+- If 50 events in a row can't be delivered, we turn the webhook off and tell the workspace owner. Fix your server and turn it back on in Settings.
+- **Settings → Webhooks** shows the last 50 deliveries with your server's answer. Deliveries are kept for 30 days.
+- Rotating the secret replaces it immediately.
+
 ## Coming next
 
-- **Webhooks:** we call your server when a message is delivered or read, or when a customer replies.
+- **More API:** read conversations and send replies from your own tools; Bookings and Forms reading.
