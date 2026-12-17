@@ -14,10 +14,10 @@ const post: BlogPost = {
     small: "One number, both at once"
   },
   date: "2026-11-19",
-  updated: "2026-12-09",
+  updated: "2026-12-18",
   keyword: "whatsapp coexistence",
   summary:
-    "WhatsApp coexistence lets you keep using the WhatsApp Business app on your phone while a platform such as Whatching uses the same number through Meta's API. Messages are mirrored between the two, and up to six months of one-to-one chats and your contacts can be synced. Some app features switch off, including broadcast lists, disappearing messages and live location.",
+    "WhatsApp coexistence lets you keep using the WhatsApp Business app on your phone while a platform such as Whatching uses the same number through Meta's API. New messages are mirrored between the two and your contacts can be synced. Whatching doesn't import past chats: they stay in the app. Some app features switch off, including broadcast lists, disappearing messages and live location.",
   blocks: [
     {
       type: "p",
@@ -43,7 +43,7 @@ const post: BlogPost = {
       type: "figure",
       name: "coexistence",
       caption:
-        "With coexistence, the WhatsApp Business app and Whatching use the same number. One-to-one chats from the last 6 months and your contacts can sync, from Meta's coexistence documentation."
+        "With coexistence, the WhatsApp Business app and Whatching use the same number. Your contacts sync and new messages show in both; past chats stay in the app."
     },
     {
       type: "h2",
@@ -55,25 +55,25 @@ const post: BlogPost = {
     },
     {
       type: "table",
-      caption: "What syncs with coexistence",
-      head: ["What", "Syncs to the platform?", "Details from Meta"],
+      caption: "What you see in Whatching with coexistence",
+      head: ["What", "In Whatching?", "Details"],
       rows: [
         [
-          "One-to-one chats",
+          "New one-to-one chats",
           "Yes",
-          "Chat messages from the most recent 6 months can be synced. New messages sent and received are mirrored between the app and the platform"
+          "Messages sent and received after you connect are mirrored between the app and Whatching"
+        ],
+        [
+          "Past one-to-one chats",
+          "No",
+          "Whatching doesn't import them. Earlier messages stay in the WhatsApp Business app"
         ],
         [
           "Contacts",
           "Yes",
-          "All contacts with a WhatsApp number can be synced"
+          "Contacts with a WhatsApp number are added automatically. You can turn this off for each number"
         ],
-        ["Group chats", "No", "Group chats are not synced"],
-        [
-          "Photos and files in past chats",
-          "Partly",
-          "The files themselves come across only for media messages sent within 14 days of connecting"
-        ],
+        ["Group chats", "No", "Group chats stay in the app only"],
         [
           "Messages you send from the app after connecting",
           "Yes",
@@ -83,7 +83,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Sharing past chats is your choice. During setup, the app asks you to confirm whether to share your chat history. If you decline, your past chats are not shared with the platform."
+      text: "Meta lets platforms ask for up to six months of past one-to-one chats, and during setup the app may ask whether to share your chat history. Whatching doesn't import past chats either way: your earlier messages stay in the WhatsApp Business app, and Whatching shows chats from the moment you connect."
     },
     {
       type: "p",
@@ -91,7 +91,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Meta gives the provider 24 hours after you connect to finish syncing. If it isn't done in time, the number has to be disconnected and connected again. Meta advises keeping the WhatsApp Business app open while this runs, and says it can take several minutes, depending on how much history you have and your internet speed."
+      text: "Meta gives the provider 24 hours after you connect to finish syncing contacts. If it isn't done in time, the number has to be disconnected and connected again. Meta advises keeping the WhatsApp Business app open while this runs, and says it can take several minutes, depending on how many contacts you have and your internet speed."
     },
     {
       type: "h2",
@@ -215,7 +215,7 @@ const post: BlogPost = {
         "**Check your business profile.** Meta shows the profile picture, name, category and website from your app. Confirm it is the right account.",
         "**Choose or create a business portfolio.** A new one asks for your business name, email, country and website.",
         "**Scan the QR code from inside the WhatsApp Business app.** Meta also sends a WhatsApp message to the number with a link to the code. The flow moves on once you scan it.",
-        "**Choose whether to share your chat history** if the app asks.",
+        "**Answer the chat history question** if the app asks. Either answer is fine: Whatching doesn't import past chats.",
         "**Confirm your account name and pick a time zone**, then accept the terms.",
         "**Keep the app open** while the sync finishes. The app refreshes to show that the number is connected to the API."
       ]
@@ -243,7 +243,7 @@ const post: BlogPost = {
     {
       question: "Will I lose my WhatsApp Business app chats with coexistence?",
       answer:
-        "No. Your chats stay in the app on your phone. If you agree to share your history, up to six months of one-to-one chats can be synced to the platform, with files included for media sent within 14 days of connecting. Group chats are not synced. Deleting the app account to move to the API is what loses history."
+        "No. Your chats stay in the app on your phone. Whatching doesn't import past chats: it shows new messages from the moment you connect, and they appear in both places. Group chats stay in the app only. Deleting the app account to move to the API is what loses history."
     },
     {
       question: "Can I use coexistence with a personal WhatsApp number?",

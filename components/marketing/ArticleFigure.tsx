@@ -392,7 +392,7 @@ const Coexistence = () => (
           className="text-[11.5px] leading-snug max-w-[150px]"
           style={{ color: soft }}
         >
-          Chats and contacts sync. New messages show in both.
+          Contacts sync. New messages show in both.
         </span>
       </div>
       <Side

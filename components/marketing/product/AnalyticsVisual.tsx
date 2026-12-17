@@ -88,7 +88,6 @@ const broadcasts = [
     sent: 2483,
     delivered: 2431,
     read: 1862,
-    replied: 318,
     clicks: 656
   },
   {
@@ -97,7 +96,6 @@ const broadcasts = [
     sent: 1312,
     delivered: 1287,
     read: 941,
-    replied: 126,
     clicks: 289
   },
   {
@@ -106,7 +104,6 @@ const broadcasts = [
     sent: 1140,
     delivered: 1118,
     read: 802,
-    replied: 97,
     clicks: 214
   }
 ];
@@ -733,9 +730,6 @@ const AnalyticsVisual = ({
                         Delivered
                       </th>
                       <th className="text-right font-medium pb-2 pl-2">Read</th>
-                      <th className="hidden @xl:table-cell text-right font-medium pb-2 pl-2">
-                        Replied
-                      </th>
                       <th className="text-right font-medium pb-2 pl-2">
                         Clicks
                       </th>
@@ -779,12 +773,6 @@ const AnalyticsVisual = ({
                           style={{ color: "#26332d" }}
                         >
                           {fmt(b.read)}
-                        </td>
-                        <td
-                          className="hidden @xl:table-cell text-right pl-2"
-                          style={{ color: "#26332d" }}
-                        >
-                          {fmt(b.replied)}
                         </td>
                         <td
                           className="text-right pl-2 font-semibold"

@@ -67,12 +67,11 @@ export const features: Feature[] = [
       {
         title: "Connect your number",
         description:
-          "Bring your existing WhatsApp Business number in through the official API — no losing your chat history."
+          "Bring your existing WhatsApp Business number in through the official API. Your past chats stay in the WhatsApp Business app."
       },
       {
         title: "Build your audience",
-        description:
-          "Import and segment contacts by tags, source or lifecycle stage."
+        description: "Import contacts and group them with tags."
       },
       {
         title: "Launch and automate",
@@ -115,7 +114,7 @@ export const features: Feature[] = [
       {
         question: "Do I need a WhatsApp Business API number to start?",
         answer:
-          "Yes — Whatching helps you set one up, or migrate an existing WhatsApp Business App number without losing your chat history."
+          "Yes. Whatching helps you set one up, or connect an existing WhatsApp Business app number. Your past chats stay in the app on your phone."
       },
       {
         question: "Is this the same as bulk WhatsApp senders?",
@@ -149,7 +148,7 @@ export const features: Feature[] = [
       "Send offers and updates to thousands of customers at once, each with their own name, and see who received, read and tapped every message.",
     seoTitle: "WhatsApp Broadcast & Bulk Messaging Software | Whatching",
     seoDescription:
-      "Send a WhatsApp broadcast to thousands of contacts at once, now or scheduled, using approved templates with images and buttons. Track delivered, read and replied.",
+      "Send a WhatsApp broadcast to thousands of contacts at once, now or scheduled, using approved templates with images and buttons. Track delivered and read.",
     problem:
       "Generic blasts get ignored, and most bulk-messaging tools give you no visibility into what happened after you hit send.",
     solution:
@@ -157,7 +156,8 @@ export const features: Feature[] = [
     howItWorks: [
       {
         title: "Pick your audience",
-        description: "Segment contacts by tag, source, or custom attribute."
+        description:
+          "Choose who gets it by tag, the ad they came from, how they answered an earlier broadcast, or when they last messaged you."
       },
       {
         title: "Design the message",
@@ -181,7 +181,7 @@ export const features: Feature[] = [
       {
         title: "Delivery analytics",
         description:
-          "Track delivered, read and replied counts, plus template button clicks, per campaign."
+          "See sent, delivered and read counts and button clicks for each broadcast, and how many people replied to your latest one."
       }
     ],
     useCases: [
@@ -190,9 +190,8 @@ export const features: Feature[] = [
         description: "Time-boxed offers segmented by customer tier."
       },
       {
-        title: "Back in stock and new arrivals",
-        description:
-          "Tell customers when a popular item is back or a new range lands."
+        title: "New arrivals",
+        description: "Tell customers when a new range lands."
       },
       {
         title: "Event reminders",
@@ -217,7 +216,7 @@ export const features: Feature[] = [
       {
         question: "Can I see who read my broadcast?",
         answer:
-          "Yes. Each broadcast shows how many messages were delivered, read and replied to, and how many people tapped each button."
+          "Yes. Each broadcast shows how many messages were delivered and read, and how many people tapped each button. Analytics also shows how many people replied within a day to your latest broadcast."
       }
     ],
     ctaLabel: "Create a broadcast",
@@ -255,7 +254,7 @@ export const features: Feature[] = [
       {
         title: "Qualifies & assigns",
         description:
-          "Hands qualified conversations to the right agent, with full context."
+          "Hands the chat to your team when a person is needed, with the whole conversation in the shared inbox."
       }
     ],
     benefits: [
@@ -340,12 +339,12 @@ export const features: Feature[] = [
       {
         title: "Set the trigger",
         description:
-          "Start a flow from a keyword, a broadcast reply, or a website form."
+          "Your main flow answers customers who message you, and a Click-to-WhatsApp ad can open a flow of its own."
       },
       {
         title: "Design the path",
         description:
-          "Add messages, questions, conditions and actions on a visual canvas."
+          "Add messages, menus and buttons on a visual canvas, and choose where each button leads."
       },
       {
         title: "Publish and adjust",
@@ -359,45 +358,46 @@ export const features: Feature[] = [
       },
       {
         title: "Branching logic",
-        description: "Route users based on their actual answers."
+        description: "Each button leads to its own next step."
       },
       {
-        title: "Reusable building blocks",
-        description: "Clone and adapt flows across campaigns."
+        title: "Start from a template",
+        description:
+          "Begin with the starter flow (a menu, answers, a booking step and a hand-over) and fill in your own words."
       }
     ],
     useCases: [
       {
         title: "Product recommendation",
         description:
-          "Ask 2–3 questions, then recommend the right product or plan."
+          "Ask 2–3 questions with buttons, then show the right product or plan."
       },
       {
         title: "Appointment booking",
         description:
-          "Ask for a preferred date and time, then hand the chat to your team to confirm."
+          "On Pro, send your booking form so customers pick a free time. Otherwise, ask for a day and time and hand the chat to your team."
       },
       {
         title: "Lead qualification",
         description:
-          "Capture the details your sales team needs before assignment."
+          "Ask a few questions with buttons, then hand the chat to your team with the answers in the conversation."
       }
     ],
     faq: [
       {
         question: "Do I need technical knowledge to build a flow?",
         answer:
-          "No — flows are built visually with drag-and-drop steps and conditions."
+          "No. You build flows by dragging blocks onto a canvas and linking buttons to the next step."
       },
       {
         question: "Can flows hand off to a human agent?",
         answer:
-          "Yes — any flow step can assign the conversation to an agent or team."
+          "Yes. A hand-over step passes the chat to your team in the shared inbox, where a teammate picks it up."
       },
       {
         question: "What can a chatbot include?",
         answer:
-          "Messages, list menus, carousels, questions with branches, AI replies, and a hand-over to a teammate. You build it by dragging blocks onto a canvas."
+          "Messages, list menus, carousels, buttons that lead to different steps, AI replies, and a hand-over to a teammate. You build it by dragging blocks onto a canvas."
       },
       {
         question: "Can I use the same builder for Instagram?",
@@ -465,7 +465,8 @@ export const features: Feature[] = [
       },
       {
         title: "Sales teams",
-        description: "Hand qualified leads from AI straight to the right rep."
+        description:
+          "When the AI hands a chat over, it waits in the inbox with the whole conversation, ready for a teammate to pick up."
       },
       {
         title: "Agencies",
@@ -520,11 +521,12 @@ export const features: Feature[] = [
       },
       {
         title: "Explore by channel",
-        description: "Filter by WhatsApp or Instagram, campaign, or agent."
+        description:
+          "Look at today, the last 7, 30 or 90 days, in your own time zone."
       },
       {
         title: "Act on the trend",
-        description: "Double down on what converts, fix what doesn't."
+        description: "Do more of what works, fix what doesn't."
       }
     ],
     benefits: [
@@ -546,7 +548,7 @@ export const features: Feature[] = [
       {
         title: "Campaign reporting",
         description:
-          "Delivered, read and replied counts, plus template button clicks, for every broadcast."
+          "Delivered and read counts and button clicks for every broadcast, plus replies to your latest one."
       },
       {
         title: "Message costs",

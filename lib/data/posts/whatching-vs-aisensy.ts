@@ -25,7 +25,7 @@ const post: BlogPost = {
     versus: "AiSensy"
   },
   date: "2026-11-19",
-  updated: "2026-12-11",
+  updated: "2026-12-18",
   keyword: "aisensy alternative",
   summary:
     "AiSensy suits businesses that want a free plan to start, a low ₹1,500 entry price, more agents per plan, a Shopify integration and a mobile app. Whatching suits businesses that want the chatbot builder and AI included in the plan, Meta's message charges at 0% markup and Instagram automation on Pro. AiSensy prices below were checked on 19 November 2026.",
@@ -101,7 +101,7 @@ const post: BlogPost = {
         ],
         [
           "Scheduled broadcasts",
-          "Send now or schedule, with delivered, read and replied counts and button clicks.",
+          "Send now or schedule, with delivered and read counts and button clicks, plus replies to your latest broadcast.",
           `Campaign scheduler and click tracking from Pro upward. ${src}`
         ],
         [

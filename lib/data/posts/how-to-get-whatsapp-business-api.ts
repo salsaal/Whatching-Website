@@ -14,7 +14,7 @@ const post: BlogPost = {
     small: "in Meta's signup window, from Facebook login to display name"
   },
   date: "2026-11-19",
-  updated: "2026-11-19",
+  updated: "2026-12-18",
   keyword: "how to get whatsapp business api",
   summary:
     "To get the WhatsApp Business API, you sign up through a provider such as Whatching, which opens Meta's own signup window. You log in with Facebook, enter a phone number and verify it with a code by SMS or call, choose or create a Meta business portfolio, and set a display name. Business verification can come later, but it raises your sending limits.",
@@ -133,7 +133,7 @@ const post: BlogPost = {
         [
           "WhatsApp Business app",
           "Connect it through coexistence and keep using the app. Or delete the account and use the number on the API only",
-          "Coexistence keeps the app and can sync up to six months of chats. Deleting loses the history, and the number can't go back to the app until it is removed from the API"
+          "Coexistence keeps the app, with your past chats still on your phone. Deleting loses the history, and the number can't go back to the app until it is removed from the API"
         ],
         ["Not on WhatsApp", "Register it during signup", "Nothing to move"]
       ]

@@ -464,7 +464,7 @@ export const industries: Industry[] = [
       {
         question: "Does Whatching book site visits on its own?",
         answer:
-          "No. The chatbot can ask for a preferred day and time, and your agent confirms the visit. You can then send a site visit confirmation template."
+          "On the Pro plan, yes: send your booking form and the buyer picks a free time for the visit in WhatsApp. It's booked straight away, with a WhatsApp reminder before the visit. On Basic, the chatbot asks for a preferred day and time and your agent confirms the visit. Whatching doesn't sync with outside calendars."
       }
     ]
   },

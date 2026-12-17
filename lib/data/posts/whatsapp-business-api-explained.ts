@@ -15,7 +15,7 @@ const post: BlogPost = {
     small: "to reply freely after a customer's last message"
   },
   date: "2026-07-10",
-  updated: "2026-12-10",
+  updated: "2026-12-18",
   keyword: "what is whatsapp business api",
   summary:
     "The WhatsApp Business API is Meta's official way for businesses to send and receive WhatsApp messages through software, so a team, a chatbot and an AI agent can share one number. You connect your number through a provider such as Whatching, start chats with Meta-approved templates, reply freely within 24 hours of a customer's last message, and pay Meta for each delivered message.",
@@ -55,7 +55,7 @@ const post: BlogPost = {
         "Meta's platform passes the message to Whatching, where it appears in the shared team inbox.",
         "A chatbot asks a couple of questions, such as travel dates and number of people, then hands the chat to a teammate.",
         "The teammate replies from Whatching. Meta delivers the reply to the customer's WhatsApp as normal.",
-        "That evening, Wanderly sends an approved offer template to customers who have agreed to hear from it, and sees how many were delivered, read and replied to."
+        "That evening, Wanderly sends an approved offer template to customers who have agreed to hear from it, and sees how many were delivered and read."
       ]
     },
     {

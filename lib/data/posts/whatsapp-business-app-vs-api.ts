@@ -14,7 +14,7 @@ const post: BlogPost = {
     small: "Or both on one number, with coexistence"
   },
   date: "2026-11-19",
-  updated: "2026-11-19",
+  updated: "2026-12-18",
   keyword: "whatsapp business app vs api",
   summary:
     "The WhatsApp Business app is free and suits an owner or small team replying to customers by hand, on one phone and up to four linked devices. The WhatsApp Business API suits businesses that need broadcasts to opted-in customers, chatbots, AI replies and a shared team inbox, and Meta charges per message. With coexistence, one number can use both.",
@@ -66,7 +66,7 @@ const post: BlogPost = {
         [
           "Broadcasts",
           "Broadcast lists reach only contacts who have saved your number",
-          "Meta-approved templates to any customer who has opted in, sent now or scheduled, with delivered, read and replied counts"
+          "Meta-approved templates to any customer who has opted in, sent now or scheduled, with delivered and read counts"
         ],
         [
           "Automation and chatbots",
@@ -173,7 +173,7 @@ const post: BlogPost = {
         "Messages you send from the app stay free. Messages sent through the API are charged at Meta's normal rates.",
         "Broadcast lists in the app are switched off. Existing lists become read-only and you can't create new ones, so broadcasts move to the API.",
         "Group chats are not synced to the API.",
-        "Meta allows up to 180 days of earlier chat history to be synced, only within 24 hours of connecting. Ask your provider whether it does this.",
+        "Meta allows up to 180 days of earlier chat history to be synced, only within 24 hours of connecting. Ask your provider whether it does this. Whatching doesn't: past chats stay in the app.",
         "You can link up to four companion devices. WhatsApp for Windows and WhatsApp for Wear OS are not supported, and existing linked devices are unlinked when you connect, so you link them again afterwards.",
         "A number used with both the app and the API sends at a fixed rate of 20 messages a second."
       ]

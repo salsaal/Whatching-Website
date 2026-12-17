@@ -18,7 +18,7 @@ const keys: { id: AnalyticsPanel; title: string; desc: string }[] = [
   {
     id: "broadcasts",
     title: "Broadcast results",
-    desc: "Sent, delivered, read, replied and button clicks for every broadcast."
+    desc: "Sent, delivered, read and button clicks for every broadcast, and replies to your latest one."
   },
   {
     id: "charges",

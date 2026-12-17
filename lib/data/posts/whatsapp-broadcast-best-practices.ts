@@ -14,7 +14,7 @@ const post: BlogPost = {
     small: "A chosen segment, the customer’s name and one clear button"
   },
   date: "2026-08-12",
-  updated: "2026-11-19",
+  updated: "2026-12-18",
   keyword: "whatsapp broadcast",
   summary:
     "A WhatsApp broadcast on the official platform is one Meta-approved template message sent to many opted-in contacts at once. In India, each delivered marketing message costs ₹0.8631 at Meta's rates from 1 October 2026. The broadcasts that work go to a chosen segment, use saved details such as the customer's name, offer one clear button, and are judged on replies and button taps.",
@@ -261,7 +261,7 @@ const post: BlogPost = {
     },
     {
       type: "p",
-      text: "Each [Whatching broadcast](/features/whatsapp-broadcast) shows delivered, read and replied counts and button clicks. Compare them across segments and send times over several broadcasts, and note what you changed each time."
+      text: "Each [Whatching broadcast](/features/whatsapp-broadcast) shows delivered and read counts and button clicks, and Analytics shows how many people replied to your latest one. Compare them across segments and send times over several broadcasts, and note what you changed each time."
     },
     { type: "h2", text: "WhatsApp broadcast checklist" },
     {
